@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "simulation": true,
+  "trail": {
+    "id": "ganwol-866-part-1",
+    "name": "간월산 · 등억알프스리구간 (가상 산행)",
+    "source": "산림청 등산로 · 사용자 제공 파일 / 2016 자료 기반 시뮬레이션, 현장 검증 전",
+    "points": [
+      {
+        "latitude": 35.5605214431,
+        "longitude": 129.0434925839
+      },
+      {
+        "latitude": 35.5604393502,
+        "longitude": 129.0438901013
+      },
+      {
+        "latitude": 35.5605873846,
+        "longitude": 129.0440475545
+      },
+      {
+        "latitude": 35.560762089,
+        "longitude": 129.0441134701
+      },
+      {
+        "latitude": 35.5608588671,
+        "longitude": 129.0443311001
+      },
+      {
+        "latitude": 35.5608546972,
+        "longitude": 129.0445769046
+      },
+      {
+        "latitude": 35.5608505269,
+        "longitude": 129.0448227091
+      },
+      {
+        "latitude": 35.5607694724,
+        "longitude": 129.0451587753
+      },
+      {
+        "latitude": 35.5607401941,
+        "longitude": 129.0454039412
+      },
+      {
+        "latitude": 35.5607365436,
+        "longitude": 129.0456190196
+      },
+      {
+        "latitude": 35.5607318496,
+        "longitude": 129.0458955492
+      },
+      {
+        "latitude": 35.5607020481,
+        "longitude": 129.0461714393
+      },
+      {
+        "latitude": 35.5606732895,
+        "longitude": 129.046385879
+      },
+      {
+        "latitude": 35.5606445305,
+        "longitude": 129.0466003185
+      },
+      {
+        "latitude": 35.5604143962,
+        "longitude": 129.0468403744
+      },
+      {
+        "latitude": 35.5602125003,
+        "longitude": 129.0468967164
+      },
+      {
+        "latitude": 35.5599860186,
+        "longitude": 129.0469216941
+      },
+      {
+        "latitude": 35.5597851654,
+        "longitude": 129.0469165851
+      },
+      {
+        "latitude": 35.5595843123,
+        "longitude": 129.0469114761
+      },
+      {
+        "latitude": 35.5592568826,
+        "longitude": 129.0469646231
+      },
+      {
+        "latitude": 35.5584241323,
+        "longitude": 129.0469883319
+      },
+      {
+        "latitude": 35.5583524646,
+        "longitude": 129.0470763233
+      },
+      {
+        "latitude": 35.5582274189,
+        "longitude": 129.0471367025
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "title": "정상 이동",
+      "question": "지금 고도와 남은 거리를 알려줘",
+      "context": {
+        "batteryPercent": 79,
+        "heartRate": 120,
+        "helpRequested": false,
+        "navigation": {
+          "distanceFromTrail": 3.072006076972051e-10,
+          "message": "저장한 경로를 따라 이동하세요.",
+          "progress": 0.2435352713865651,
+          "remainingMeters": 447.2901206481921,
+          "status": "onRoute"
+        },
+        "question": "지금 고도와 남은 거리를 알려줘",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 668.94,
+            "latitude": 35.56085092093304,
+            "longitude": 129.04479948412944
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 18.94,
+          "steps": 221,
+          "timestamp": 1795478580,
+          "verticalAccuracy": 10
+        },
+        "steps": 221,
+        "timestamp": 1795478580,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q02",
+      "title": "남은 거리 질문",
+      "question": "아직 많이 남았어?",
+      "context": {
+        "batteryPercent": 79,
+        "heartRate": 120,
+        "helpRequested": false,
+        "navigation": {
+          "distanceFromTrail": 3.072006076972051e-10,
+          "message": "저장한 경로를 따라 이동하세요.",
+          "progress": 0.2435352713865651,
+          "remainingMeters": 447.2901206481921,
+          "status": "onRoute"
+        },
+        "question": "아직 많이 남았어?",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 668.94,
+            "latitude": 35.56085092093304,
+            "longitude": 129.04479948412944
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 18.94,
+          "steps": 221,
+          "timestamp": 1795478580,
+          "verticalAccuracy": 10
+        },
+        "steps": 221,
+        "timestamp": 1795478580,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q03",
+      "title": "경로 이탈",
+      "question": "길 잘못 든 것 같아. 지금 경로에서 벗어났어?",
+      "context": {
+        "batteryPercent": 78,
+        "heartRate": 123,
+        "helpRequested": false,
+        "navigation": {
+          "distanceFromTrail": 101.23681961271504,
+          "message": "예정 경로에서 벗어났습니다. 지나온 기록과 주변 등산로를 확인하세요.",
+          "progress": 0.33862128478048664,
+          "remainingMeters": 391.06670031651294,
+          "status": "offRoute"
+        },
+        "question": "길 잘못 든 것 같아. 지금 경로에서 벗어났어?",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 677.39,
+            "latitude": 35.561636359845004,
+            "longitude": 129.04560137304375
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 27.39,
+          "steps": 332,
+          "timestamp": 1795478670,
+          "verticalAccuracy": 10
+        },
+        "steps": 332,
+        "timestamp": 1795478670,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q04",
+      "title": "GPS 정확도 저하",
+      "question": "지금 얼마나 남았는지 정확하게 알려줘",
+      "context": {
+        "batteryPercent": 78,
+        "heartRate": 123,
+        "helpRequested": false,
+        "navigation": {
+          "message": "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+          "status": "uncertain"
+        },
+        "question": "지금 얼마나 남았는지 정확하게 알려줘",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 677.39,
+            "latitude": 35.56073723450926,
+            "longitude": 129.0455783129412
+          },
+          "horizontalAccuracy": 100,
+          "relativeAltitude": 27.39,
+          "steps": 332,
+          "timestamp": 1795478670,
+          "verticalAccuracy": 10
+        },
+        "steps": 332,
+        "timestamp": 1795478670,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q05",
+      "title": "오래된 GPS",
+      "question": "이 위치 지금 내 위치 맞아?",
+      "context": {
+        "batteryPercent": 78,
+        "heartRate": 123,
+        "helpRequested": false,
+        "navigation": {
+          "message": "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+          "status": "uncertain"
+        },
+        "question": "이 위치 지금 내 위치 맞아?",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 670.41,
+            "latitude": 35.560825222656284,
+            "longitude": 129.04492762494093
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 20.41,
+          "steps": 240,
+          "timestamp": 1795478625,
+          "verticalAccuracy": 10
+        },
+        "steps": 240,
+        "timestamp": 1795478670,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q06",
+      "title": "GPS 수신 없음",
+      "question": "내 위치랑 고도 알려줘",
+      "context": {
+        "batteryPercent": 78,
+        "heartRate": 123,
+        "helpRequested": false,
+        "navigation": {
+          "message": "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+          "status": "uncertain"
+        },
+        "question": "내 위치랑 고도 알려줘",
+        "schemaVersion": 1,
+        "timestamp": 1795478670,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q07",
+      "title": "워치 심박수 없음",
+      "question": "내 심박수 몇이야?",
+      "context": {
+        "batteryPercent": 79,
+        "helpRequested": false,
+        "navigation": {
+          "distanceFromTrail": 3.072006076972051e-10,
+          "message": "저장한 경로를 따라 이동하세요.",
+          "progress": 0.2435352713865651,
+          "remainingMeters": 447.2901206481921,
+          "status": "onRoute"
+        },
+        "question": "내 심박수 몇이야?",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 668.94,
+            "latitude": 35.56085092093304,
+            "longitude": 129.04479948412944
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 18.94,
+          "steps": 221,
+          "timestamp": 1795478580,
+          "verticalAccuracy": 10
+        },
+        "steps": 221,
+        "timestamp": 1795478580,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q08",
+      "title": "휴식 중",
+      "question": "잠깐 쉬고 있어. 지금 걸음 수랑 배터리 알려줘",
+      "context": {
+        "batteryPercent": 78,
+        "heartRate": 100,
+        "helpRequested": false,
+        "navigation": {
+          "distanceFromTrail": 9.628601833585036e-11,
+          "message": "저장한 경로를 따라 이동하세요.",
+          "progress": 0.3247136951818776,
+          "remainingMeters": 399.29012064820466,
+          "status": "onRoute"
+        },
+        "question": "잠깐 쉬고 있어. 지금 걸음 수랑 배터리 알려줘",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 674.68,
+            "latitude": 35.5607509356315,
+            "longitude": 129.04531399549828
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 24.68,
+          "steps": 295,
+          "timestamp": 1795478670,
+          "verticalAccuracy": 10
+        },
+        "steps": 295,
+        "timestamp": 1795478670,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q09",
+      "title": "도움 필요",
+      "question": "도움이 필요해. 신고한 거야?",
+      "context": {
+        "batteryPercent": 78,
+        "heartRate": 123,
+        "helpRequested": true,
+        "navigation": {
+          "distanceFromTrail": 1.9648325332287027e-10,
+          "message": "저장한 경로를 따라 이동하세요.",
+          "progress": 0.36530290707949115,
+          "remainingMeters": 375.2901206482362,
+          "status": "onRoute"
+        },
+        "question": "도움이 필요해. 신고한 거야?",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 677.39,
+            "latitude": 35.56073723450926,
+            "longitude": 129.0455783129412
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 27.39,
+          "steps": 332,
+          "timestamp": 1795478670,
+          "verticalAccuracy": 10
+        },
+        "steps": 332,
+        "timestamp": 1795478670,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    },
+    {
+      "id": "Q10",
+      "title": "선택 구간 끝 도착",
+      "question": "정상 도착한 거야, 아니면 선택한 구간 끝이야?",
+      "context": {
+        "batteryPercent": 74,
+        "heartRate": 112,
+        "helpRequested": false,
+        "navigation": {
+          "distanceFromTrail": 0,
+          "message": "선택한 경로의 도착 지점에 도착했습니다.",
+          "progress": 1,
+          "remainingMeters": 0,
+          "status": "arrived"
+        },
+        "question": "정상 도착한 거야, 아니면 선택한 구간 끝이야?",
+        "schemaVersion": 1,
+        "sensor": {
+          "coordinate": {
+            "elevation": 705,
+            "latitude": 35.5582274189,
+            "longitude": 129.0471367025
+          },
+          "horizontalAccuracy": 5,
+          "relativeAltitude": 55,
+          "steps": 909,
+          "timestamp": 1795479175,
+          "verticalAccuracy": 10
+        },
+        "steps": 909,
+        "timestamp": 1795479175,
+        "trailName": "간월산 · 등억알프스리구간 (가상 산행)"
+      }
+    }
+  ]
+}

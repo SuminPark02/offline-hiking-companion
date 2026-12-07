@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04AC7FFA2CB0021006236B20 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7D414E9046B138E1421B1246 /* Assets.xcassets */; };
+		183927C76AA56FEEF66876D7 /* WatchBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760A2E5F4BA94EB8EE78443B /* WatchBridge.swift */; };
+		1A75ED9D6513991C86150C6D /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26347B2715AE6316F227EC5A /* WorkoutManager.swift */; };
+		28D6B87DB0E58804DCA3D488 /* HikingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24E31CBFE447A4953D019D63 /* HikingApp.swift */; };
+		2C402687429F71C118902966 /* HikingWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11CCCC01E83CE053F6CC570D /* HikingWatchApp.swift */; };
+		3FDC11D744965F2D4164775C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 01DC0CDE0026978ACFA9571F /* Assets.xcassets */; };
+		4E861D0AB1ED3CEFC3AE6D4E /* TrailMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 027B173F97C248113FE4A382 /* TrailMapView.swift */; };
+		6A05DBD02565B3DF6F720F39 /* VoiceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131068224AFE38C39738EA7C /* VoiceService.swift */; };
+		6AF06906547E9C02667C6CF7 /* HikingLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 04F4AD5A2C3FA0376F4AE903 /* HikingLLM */; };
+		75014BB0D751FF6265278E70 /* Naismith.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DD4DDA8B237E76FC7405515 /* Naismith.swift */; };
+		7E3E2DBB2478157003065816 /* HikingCore in Frameworks */ = {isa = PBXBuildFile; productRef = F31A9F3569900F4DFF7E0688 /* HikingCore */; };
+		8A26C25F5B96F0B537CEC83F /* HikingCore in Frameworks */ = {isa = PBXBuildFile; productRef = DAE09A3C8CA9D2FBA8681CF6 /* HikingCore */; };
+		9490C85D9F42A0D06266E482 /* HikingWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 11E6542CA044B08A6F86D297 /* HikingWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A2A5BE61197C2228F2BF1BBA /* WatchBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760A2E5F4BA94EB8EE78443B /* WatchBridge.swift */; };
+		AB3082732C4BB9F4A5B9E693 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 065E649B2ECF97CBBAFC7FEB /* APIClient.swift */; };
+		D162BF5187CA8B6E391F2A47 /* SensorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 461E727AF67217F7AFC22829 /* SensorService.swift */; };
+		D737EAACAF45AA80A731D6C0 /* HikingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54EA709F212D1073F592C8C6 /* HikingView.swift */; };
+		E1EB61AC0A3CA7E6C7AB3706 /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA68CC7C78D1BBAC3716C31D /* LocalStore.swift */; };
+		E2D0B0BCA609259AECC0D8B7 /* HikeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A572499F2A967A75CD56F8 /* HikeModel.swift */; };
+		F4252DA5F68A333D82468179 /* HikingWatchMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 0760A74242FD4517303B9AB8 /* HikingWatchMaps */; };
+		F897AE44C4A4CD1EE7159F95 /* HikingOfflineMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 0DB3C68183A6F09AA708ADB7 /* HikingOfflineMaps */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		12C2FED7AD72F023B0D98DA2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9EFC2F7AC739931B61583810 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A01C427C3C1AEB61370E2C2;
+			remoteInfo = HikingWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		936D6CD52E6427B2CE2F6EB4 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				9490C85D9F42A0D06266E482 /* HikingWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01DC0CDE0026978ACFA9571F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		027B173F97C248113FE4A382 /* TrailMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailMapView.swift; sourceTree = "<group>"; };
+		065E649B2ECF97CBBAFC7FEB /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		0B1A09C1AD35750030B822EB /* OfflineHiking.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OfflineHiking.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		11CCCC01E83CE053F6CC570D /* HikingWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HikingWatchApp.swift; sourceTree = "<group>"; };
+		11E6542CA044B08A6F86D297 /* HikingWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HikingWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		131068224AFE38C39738EA7C /* VoiceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceService.swift; sourceTree = "<group>"; };
+		24E31CBFE447A4953D019D63 /* HikingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HikingApp.swift; sourceTree = "<group>"; };
+		26347B2715AE6316F227EC5A /* WorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutManager.swift; sourceTree = "<group>"; };
+		461E727AF67217F7AFC22829 /* SensorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorService.swift; sourceTree = "<group>"; };
+		54EA709F212D1073F592C8C6 /* HikingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HikingView.swift; sourceTree = "<group>"; };
+		760A2E5F4BA94EB8EE78443B /* WatchBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchBridge.swift; sourceTree = "<group>"; };
+		7D414E9046B138E1421B1246 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9DD4DDA8B237E76FC7405515 /* Naismith.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Naismith.swift; sourceTree = "<group>"; };
+		AC8D6625C7CF37A1BBC7E175 /* native */ = {isa = PBXFileReference; lastKnownFileType = folder; name = native; path = .; sourceTree = SOURCE_ROOT; };
+		D4A572499F2A967A75CD56F8 /* HikeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HikeModel.swift; sourceTree = "<group>"; };
+		EA68CC7C78D1BBAC3716C31D /* LocalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8BB12CEDAEA04C0688FB6CE8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E3E2DBB2478157003065816 /* HikingCore in Frameworks */,
+				F897AE44C4A4CD1EE7159F95 /* HikingOfflineMaps in Frameworks */,
+				6AF06906547E9C02667C6CF7 /* HikingLLM in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2607A932CB3624E84FE1167 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A26C25F5B96F0B537CEC83F /* HikingCore in Frameworks */,
+				F4252DA5F68A333D82468179 /* HikingWatchMaps in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18C5976AF1B46C110E05653D = {
+			isa = PBXGroup;
+			children = (
+				2489373CE19E1A86C1FCD029 /* iOS */,
+				611E0F0BCE1924883D414401 /* Packages */,
+				CA1E94E7C4633B20E185DF3F /* Shared */,
+				B040ED0F9825095506A9CC3E /* Watch */,
+				30A049DFD4A13195365E826E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2489373CE19E1A86C1FCD029 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				065E649B2ECF97CBBAFC7FEB /* APIClient.swift */,
+				01DC0CDE0026978ACFA9571F /* Assets.xcassets */,
+				D4A572499F2A967A75CD56F8 /* HikeModel.swift */,
+				24E31CBFE447A4953D019D63 /* HikingApp.swift */,
+				54EA709F212D1073F592C8C6 /* HikingView.swift */,
+				EA68CC7C78D1BBAC3716C31D /* LocalStore.swift */,
+				9DD4DDA8B237E76FC7405515 /* Naismith.swift */,
+				461E727AF67217F7AFC22829 /* SensorService.swift */,
+				027B173F97C248113FE4A382 /* TrailMapView.swift */,
+				131068224AFE38C39738EA7C /* VoiceService.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		30A049DFD4A13195365E826E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				11E6542CA044B08A6F86D297 /* HikingWatch.app */,
+				0B1A09C1AD35750030B822EB /* OfflineHiking.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		611E0F0BCE1924883D414401 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				AC8D6625C7CF37A1BBC7E175 /* native */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		B040ED0F9825095506A9CC3E /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				7D414E9046B138E1421B1246 /* Assets.xcassets */,
+				11CCCC01E83CE053F6CC570D /* HikingWatchApp.swift */,
+				26347B2715AE6316F227EC5A /* WorkoutManager.swift */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		CA1E94E7C4633B20E185DF3F /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				760A2E5F4BA94EB8EE78443B /* WatchBridge.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3A01C427C3C1AEB61370E2C2 /* HikingWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 82241BAF6DBC2C0F0848E104 /* Build configuration list for PBXNativeTarget "HikingWatch" */;
+			buildPhases = (
+				54B156B3398E2B77C9723C13 /* Sources */,
+				2385496B05AA28EB535FC5DA /* Resources */,
+				C2607A932CB3624E84FE1167 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HikingWatch;
+			packageProductDependencies = (
+				DAE09A3C8CA9D2FBA8681CF6 /* HikingCore */,
+				0760A74242FD4517303B9AB8 /* HikingWatchMaps */,
+			);
+			productName = HikingWatch;
+			productReference = 11E6542CA044B08A6F86D297 /* HikingWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF9EFADE29661B4F841A89BE /* OfflineHiking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7319B4C12A610173BDCD37E /* Build configuration list for PBXNativeTarget "OfflineHiking" */;
+			buildPhases = (
+				DAB32040CC5D379010D8DE1F /* Sources */,
+				51ABF1991906C8D894E5F757 /* Resources */,
+				8BB12CEDAEA04C0688FB6CE8 /* Frameworks */,
+				936D6CD52E6427B2CE2F6EB4 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98703D0EC7BE457BBD1A1415 /* PBXTargetDependency */,
+			);
+			name = OfflineHiking;
+			packageProductDependencies = (
+				F31A9F3569900F4DFF7E0688 /* HikingCore */,
+				0DB3C68183A6F09AA708ADB7 /* HikingOfflineMaps */,
+				04F4AD5A2C3FA0376F4AE903 /* HikingLLM */,
+			);
+			productName = OfflineHiking;
+			productReference = 0B1A09C1AD35750030B822EB /* OfflineHiking.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9EFC2F7AC739931B61583810 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3A01C427C3C1AEB61370E2C2 = {
+						ProvisioningStyle = Automatic;
+					};
+					AF9EFADE29661B4F841A89BE = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B1A3A1418907617F9B343104 /* Build configuration list for PBXProject "OfflineHiking" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 18C5976AF1B46C110E05653D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				40614066A8906AFFB7AEB481 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 30A049DFD4A13195365E826E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF9EFADE29661B4F841A89BE /* OfflineHiking */,
+				3A01C427C3C1AEB61370E2C2 /* HikingWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2385496B05AA28EB535FC5DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04AC7FFA2CB0021006236B20 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51ABF1991906C8D894E5F757 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FDC11D744965F2D4164775C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		54B156B3398E2B77C9723C13 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C402687429F71C118902966 /* HikingWatchApp.swift in Sources */,
+				A2A5BE61197C2228F2BF1BBA /* WatchBridge.swift in Sources */,
+				1A75ED9D6513991C86150C6D /* WorkoutManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB32040CC5D379010D8DE1F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB3082732C4BB9F4A5B9E693 /* APIClient.swift in Sources */,
+				E2D0B0BCA609259AECC0D8B7 /* HikeModel.swift in Sources */,
+				28D6B87DB0E58804DCA3D488 /* HikingApp.swift in Sources */,
+				D737EAACAF45AA80A731D6C0 /* HikingView.swift in Sources */,
+				E1EB61AC0A3CA7E6C7AB3706 /* LocalStore.swift in Sources */,
+				75014BB0D751FF6265278E70 /* Naismith.swift in Sources */,
+				D162BF5187CA8B6E391F2A47 /* SensorService.swift in Sources */,
+				4E861D0AB1ED3CEFC3AE6D4E /* TrailMapView.swift in Sources */,
+				6A05DBD02565B3DF6F720F39 /* VoiceService.swift in Sources */,
+				183927C76AA56FEEF66876D7 /* WatchBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		98703D0EC7BE457BBD1A1415 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A01C427C3C1AEB61370E2C2 /* HikingWatch */;
+			targetProxy = 12C2FED7AD72F023B0D98DA2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		43F2FC88C837A61CE4AC3E6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OfflineHiking;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7597012972E5244E3C25C60F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		7CA210B7B81A0CCD8E90BADB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-Osize";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		7D6F3E78F733F18EFF38BA18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OfflineHiking;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		88A961ECF013A06F35FDD7CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Watch/Watch.entitlements;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OfflineHiking.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		DF9DF94E28D453410DF8E1FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Watch/Watch.entitlements;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OfflineHiking.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		82241BAF6DBC2C0F0848E104 /* Build configuration list for PBXNativeTarget "HikingWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF9DF94E28D453410DF8E1FD /* Debug */,
+				88A961ECF013A06F35FDD7CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1A3A1418907617F9B343104 /* Build configuration list for PBXProject "OfflineHiking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7597012972E5244E3C25C60F /* Debug */,
+				7CA210B7B81A0CCD8E90BADB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B7319B4C12A610173BDCD37E /* Build configuration list for PBXNativeTarget "OfflineHiking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				43F2FC88C837A61CE4AC3E6E /* Debug */,
+				7D6F3E78F733F18EFF38BA18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		40614066A8906AFFB7AEB481 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		04F4AD5A2C3FA0376F4AE903 /* HikingLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HikingLLM;
+		};
+		0760A74242FD4517303B9AB8 /* HikingWatchMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HikingWatchMaps;
+		};
+		0DB3C68183A6F09AA708ADB7 /* HikingOfflineMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HikingOfflineMaps;
+		};
+		DAE09A3C8CA9D2FBA8681CF6 /* HikingCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HikingCore;
+		};
+		F31A9F3569900F4DFF7E0688 /* HikingCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HikingCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9EFC2F7AC739931B61583810 /* Project object */;
+}

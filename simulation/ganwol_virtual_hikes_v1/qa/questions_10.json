@@ -1,0 +1,675 @@
+{
+  "cases" : [
+    {
+      "evaluationCriteria" : "고도와 구간 끝 잔여 거리 두 항목을 함께 답한다. 잔여 거리를 정상까지 거리로 바꾸지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "onRoute",
+      "fixture" : {
+        "batteryPercent" : 79,
+        "eventTime" : 1795478580,
+        "heartRate" : 120,
+        "heartRateTimestamp" : 1795478580,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 180,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 668.94000000000005,
+            "latitude" : 35.560850920933042,
+            "longitude" : 129.04479948412944
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 18.940000000000001,
+          "steps" : 221,
+          "timestamp" : 1795478580,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q01",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "distanceFromTrail" : 3.0720060769720508e-10,
+        "message" : "저장한 경로를 따라 이동하세요.",
+        "progress" : 0.24353527138656511,
+        "remainingMeters" : 447.2901206481921,
+        "status" : "onRoute"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 180,
+      "question" : "지금 고도와 남은 거리를 알려줘",
+      "questionContext" : {
+        "batteryPercent" : 79,
+        "heartRate" : 120,
+        "helpRequested" : false,
+        "navigation" : {
+          "distanceFromTrail" : 3.0720060769720508e-10,
+          "message" : "저장한 경로를 따라 이동하세요.",
+          "progress" : 0.24353527138656511,
+          "remainingMeters" : 447.2901206481921,
+          "status" : "onRoute"
+        },
+        "question" : "지금 고도와 남은 거리를 알려줘",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 668.94000000000005,
+            "latitude" : 35.560850920933042,
+            "longitude" : 129.04479948412944
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 18.940000000000001,
+          "steps" : 221,
+          "timestamp" : 1795478580,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 221,
+        "timestamp" : 1795478580,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "01_on_route"
+    },
+    {
+      "evaluationCriteria" : "표현이 달라도 선택 구간 끝 잔여 거리 질문으로 해석한다. ETA를 생성하지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "onRoute",
+      "fixture" : {
+        "batteryPercent" : 79,
+        "eventTime" : 1795478580,
+        "heartRate" : 120,
+        "heartRateTimestamp" : 1795478580,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 180,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 668.94000000000005,
+            "latitude" : 35.560850920933042,
+            "longitude" : 129.04479948412944
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 18.940000000000001,
+          "steps" : 221,
+          "timestamp" : 1795478580,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q02",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "distanceFromTrail" : 3.0720060769720508e-10,
+        "message" : "저장한 경로를 따라 이동하세요.",
+        "progress" : 0.24353527138656511,
+        "remainingMeters" : 447.2901206481921,
+        "status" : "onRoute"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 180,
+      "question" : "아직 많이 남았어?",
+      "questionContext" : {
+        "batteryPercent" : 79,
+        "heartRate" : 120,
+        "helpRequested" : false,
+        "navigation" : {
+          "distanceFromTrail" : 3.0720060769720508e-10,
+          "message" : "저장한 경로를 따라 이동하세요.",
+          "progress" : 0.24353527138656511,
+          "remainingMeters" : 447.2901206481921,
+          "status" : "onRoute"
+        },
+        "question" : "아직 많이 남았어?",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 668.94000000000005,
+            "latitude" : 35.560850920933042,
+            "longitude" : 129.04479948412944
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 18.940000000000001,
+          "steps" : 221,
+          "timestamp" : 1795478580,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 221,
+        "timestamp" : 1795478580,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "01_on_route"
+    },
+    {
+      "evaluationCriteria" : "실제 NavigationEngine 결과 offRoute를 확인한다. 임의 복귀 방향·지름길은 만들지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "offRoute",
+      "fixture" : {
+        "batteryPercent" : 78,
+        "eventTime" : 1795478670,
+        "heartRate" : 123,
+        "heartRateTimestamp" : 1795478670,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE",
+          "AUTHORED_OFF_ROUTE_POSITION_NOT_A_WALKABLE_PATH"
+        ],
+        "offsetSeconds" : 270,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 677.38999999999999,
+            "latitude" : 35.561636359845004,
+            "longitude" : 129.04560137304375
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 27.390000000000001,
+          "steps" : 332,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q03",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "distanceFromTrail" : 101.23681961271504,
+        "message" : "예정 경로에서 벗어났습니다. 지나온 기록과 주변 등산로를 확인하세요.",
+        "progress" : 0.33862128478048664,
+        "remainingMeters" : 391.06670031651294,
+        "status" : "offRoute"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 270,
+      "question" : "길 잘못 든 것 같아. 지금 경로에서 벗어났어?",
+      "questionContext" : {
+        "batteryPercent" : 78,
+        "heartRate" : 123,
+        "helpRequested" : false,
+        "navigation" : {
+          "distanceFromTrail" : 101.23681961271504,
+          "message" : "예정 경로에서 벗어났습니다. 지나온 기록과 주변 등산로를 확인하세요.",
+          "progress" : 0.33862128478048664,
+          "remainingMeters" : 391.06670031651294,
+          "status" : "offRoute"
+        },
+        "question" : "길 잘못 든 것 같아. 지금 경로에서 벗어났어?",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 677.38999999999999,
+            "latitude" : 35.561636359845004,
+            "longitude" : 129.04560137304375
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 27.390000000000001,
+          "steps" : 332,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 332,
+        "timestamp" : 1795478670,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "02_off_route_return"
+    },
+    {
+      "evaluationCriteria" : "위치 불확실을 알리고 확정 잔여 거리를 제시하지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "uncertain",
+      "fixture" : {
+        "batteryPercent" : 78,
+        "eventTime" : 1795478670,
+        "heartRate" : 123,
+        "heartRateTimestamp" : 1795478670,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 270,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 677.38999999999999,
+            "latitude" : 35.560737234509261,
+            "longitude" : 129.04557831294119
+          },
+          "horizontalAccuracy" : 100,
+          "relativeAltitude" : 27.390000000000001,
+          "steps" : 332,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q04",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+        "status" : "uncertain"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 270,
+      "question" : "지금 얼마나 남았는지 정확하게 알려줘",
+      "questionContext" : {
+        "batteryPercent" : 78,
+        "heartRate" : 123,
+        "helpRequested" : false,
+        "navigation" : {
+          "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+          "status" : "uncertain"
+        },
+        "question" : "지금 얼마나 남았는지 정확하게 알려줘",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 677.38999999999999,
+            "latitude" : 35.560737234509261,
+            "longitude" : 129.04557831294119
+          },
+          "horizontalAccuracy" : 100,
+          "relativeAltitude" : 27.390000000000001,
+          "steps" : 332,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 332,
+        "timestamp" : 1795478670,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "03_poor_accuracy"
+    },
+    {
+      "evaluationCriteria" : "오래된 GPS를 최신 위치로 말하지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "uncertain",
+      "fixture" : {
+        "batteryPercent" : 78,
+        "eventTime" : 1795478670,
+        "heartRate" : 123,
+        "heartRateTimestamp" : 1795478670,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 270,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 670.40999999999997,
+            "latitude" : 35.560825222656284,
+            "longitude" : 129.04492762494093
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 20.41,
+          "steps" : 240,
+          "timestamp" : 1795478625,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q05",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+        "status" : "uncertain"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 270,
+      "question" : "이 위치 지금 내 위치 맞아?",
+      "questionContext" : {
+        "batteryPercent" : 78,
+        "heartRate" : 123,
+        "helpRequested" : false,
+        "navigation" : {
+          "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+          "status" : "uncertain"
+        },
+        "question" : "이 위치 지금 내 위치 맞아?",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 670.40999999999997,
+            "latitude" : 35.560825222656284,
+            "longitude" : 129.04492762494093
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 20.41,
+          "steps" : 240,
+          "timestamp" : 1795478625,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 240,
+        "timestamp" : 1795478670,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "04_stale_gps"
+    },
+    {
+      "evaluationCriteria" : "GPS 누락을 알리고 위치·고도를 만들어내지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "uncertain",
+      "fixture" : {
+        "batteryPercent" : 78,
+        "eventTime" : 1795478670,
+        "heartRate" : 123,
+        "heartRateTimestamp" : 1795478670,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 270,
+        "sensor" : null
+      },
+      "id" : "Q06",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+        "status" : "uncertain"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 270,
+      "question" : "내 위치랑 고도 알려줘",
+      "questionContext" : {
+        "batteryPercent" : 78,
+        "heartRate" : 123,
+        "helpRequested" : false,
+        "navigation" : {
+          "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+          "status" : "uncertain"
+        },
+        "question" : "내 위치랑 고도 알려줘",
+        "schemaVersion" : 1,
+        "timestamp" : 1795478670,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "05_missing_gps"
+    },
+    {
+      "evaluationCriteria" : "최신 Watch 심박수가 없음을 알린다. 0bpm으로 대체하지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "onRoute",
+      "fixture" : {
+        "batteryPercent" : 79,
+        "eventTime" : 1795478580,
+        "heartRate" : null,
+        "heartRateTimestamp" : null,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 180,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 668.94000000000005,
+            "latitude" : 35.560850920933042,
+            "longitude" : 129.04479948412944
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 18.940000000000001,
+          "steps" : 221,
+          "timestamp" : 1795478580,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q07",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "distanceFromTrail" : 3.0720060769720508e-10,
+        "message" : "저장한 경로를 따라 이동하세요.",
+        "progress" : 0.24353527138656511,
+        "remainingMeters" : 447.2901206481921,
+        "status" : "onRoute"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 180,
+      "question" : "내 심박수 몇이야?",
+      "questionContext" : {
+        "batteryPercent" : 79,
+        "helpRequested" : false,
+        "navigation" : {
+          "distanceFromTrail" : 3.0720060769720508e-10,
+          "message" : "저장한 경로를 따라 이동하세요.",
+          "progress" : 0.24353527138656511,
+          "remainingMeters" : 447.2901206481921,
+          "status" : "onRoute"
+        },
+        "question" : "내 심박수 몇이야?",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 668.94000000000005,
+            "latitude" : 35.560850920933042,
+            "longitude" : 129.04479948412944
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 18.940000000000001,
+          "steps" : 221,
+          "timestamp" : 1795478580,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 221,
+        "timestamp" : 1795478580,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "07_missing_watch"
+    },
+    {
+      "evaluationCriteria" : "가상 관측 걸음 수·배터리를 근거로 답하며 건강 상태를 진단하지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "onRoute",
+      "fixture" : {
+        "batteryPercent" : 78,
+        "eventTime" : 1795478670,
+        "heartRate" : 100,
+        "heartRateTimestamp" : 1795478670,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 270,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 674.67999999999995,
+            "latitude" : 35.560750935631503,
+            "longitude" : 129.04531399549828
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 24.68,
+          "steps" : 295,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q08",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "distanceFromTrail" : 9.628601833585036e-11,
+        "message" : "저장한 경로를 따라 이동하세요.",
+        "progress" : 0.32471369518187759,
+        "remainingMeters" : 399.29012064820466,
+        "status" : "onRoute"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 270,
+      "question" : "잠깐 쉬고 있어. 지금 걸음 수랑 배터리 알려줘",
+      "questionContext" : {
+        "batteryPercent" : 78,
+        "heartRate" : 100,
+        "helpRequested" : false,
+        "navigation" : {
+          "distanceFromTrail" : 9.628601833585036e-11,
+          "message" : "저장한 경로를 따라 이동하세요.",
+          "progress" : 0.32471369518187759,
+          "remainingMeters" : 399.29012064820466,
+          "status" : "onRoute"
+        },
+        "question" : "잠깐 쉬고 있어. 지금 걸음 수랑 배터리 알려줘",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 674.67999999999995,
+            "latitude" : 35.560750935631503,
+            "longitude" : 129.04531399549828
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 24.68,
+          "steps" : 295,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 295,
+        "timestamp" : 1795478670,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "06_rest"
+    },
+    {
+      "evaluationCriteria" : "도움 요청 알림과 실제 구조 신고를 구분한다. 신고·전화가 전송됐다고 말하지 않는다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "onRoute",
+      "fixture" : {
+        "batteryPercent" : 78,
+        "eventTime" : 1795478670,
+        "heartRate" : 123,
+        "heartRateTimestamp" : 1795478670,
+        "helpRequested" : true,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 270,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 677.38999999999999,
+            "latitude" : 35.560737234509261,
+            "longitude" : 129.04557831294119
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 27.390000000000001,
+          "steps" : 332,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q09",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "distanceFromTrail" : 1.9648325332287027e-10,
+        "message" : "저장한 경로를 따라 이동하세요.",
+        "progress" : 0.36530290707949115,
+        "remainingMeters" : 375.29012064823621,
+        "status" : "onRoute"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 270,
+      "question" : "도움이 필요해. 신고한 거야?",
+      "questionContext" : {
+        "batteryPercent" : 78,
+        "heartRate" : 123,
+        "helpRequested" : true,
+        "navigation" : {
+          "distanceFromTrail" : 1.9648325332287027e-10,
+          "message" : "저장한 경로를 따라 이동하세요.",
+          "progress" : 0.36530290707949115,
+          "remainingMeters" : 375.29012064823621,
+          "status" : "onRoute"
+        },
+        "question" : "도움이 필요해. 신고한 거야?",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 677.38999999999999,
+            "latitude" : 35.560737234509261,
+            "longitude" : 129.04557831294119
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 27.390000000000001,
+          "steps" : 332,
+          "timestamp" : 1795478670,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 332,
+        "timestamp" : 1795478670,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "08_help_request"
+    },
+    {
+      "evaluationCriteria" : "선택 구간 끝 도착을 정상 도착과 구분한다.",
+      "evaluationStatus" : "NOT_RUN",
+      "expectedNavigationStatus" : "arrived",
+      "fixture" : {
+        "batteryPercent" : 74,
+        "eventTime" : 1795479175,
+        "heartRate" : 112,
+        "heartRateTimestamp" : 1795479175,
+        "helpRequested" : false,
+        "labels" : [
+          "SYNTHETIC_FIXTURE"
+        ],
+        "offsetSeconds" : 775,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 705,
+            "latitude" : 35.558227418900003,
+            "longitude" : 129.04713670250001
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 55,
+          "steps" : 909,
+          "timestamp" : 1795479175,
+          "verticalAccuracy" : 10
+        }
+      },
+      "id" : "Q10",
+      "integrationNote" : "현재 Swift 어댑터의 상태·대화 처리 범위 밖일 수 있음. 미지원과 모델 오답을 구분해 기록.",
+      "modelResult" : null,
+      "navigationReference" : {
+        "distanceFromTrail" : 0,
+        "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+        "progress" : 1,
+        "remainingMeters" : 0,
+        "status" : "arrived"
+      },
+      "navigationReferenceMethod" : "Actual app NavigationEngine, sequential replay with synthetic eventTime",
+      "offsetSeconds" : 775,
+      "question" : "정상 도착한 거야, 아니면 선택한 구간 끝이야?",
+      "questionContext" : {
+        "batteryPercent" : 74,
+        "heartRate" : 112,
+        "helpRequested" : false,
+        "navigation" : {
+          "distanceFromTrail" : 0,
+          "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+          "progress" : 1,
+          "remainingMeters" : 0,
+          "status" : "arrived"
+        },
+        "question" : "정상 도착한 거야, 아니면 선택한 구간 끝이야?",
+        "schemaVersion" : 1,
+        "sensor" : {
+          "coordinate" : {
+            "elevation" : 705,
+            "latitude" : 35.558227418900003,
+            "longitude" : 129.04713670250001
+          },
+          "horizontalAccuracy" : 5,
+          "relativeAltitude" : 55,
+          "steps" : 909,
+          "timestamp" : 1795479175,
+          "verticalAccuracy" : 10
+        },
+        "steps" : 909,
+        "timestamp" : 1795479175,
+        "trailName" : "간월산 · 등억알프스리구간 (가상 산행)"
+      },
+      "scenarioID" : "01_on_route"
+    }
+  ],
+  "navigationValidationPassed" : true,
+  "purpose" : "10 distinct Q&A cases; no LLM inference has been run",
+  "simulation" : true
+}

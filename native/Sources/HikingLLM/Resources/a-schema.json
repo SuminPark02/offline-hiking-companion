@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "clarification_slots": {
+      "items": {
+        "enum": [
+          "patient.symptoms",
+          "patient.which_symptom",
+          "patient.symptom_confirm",
+          "dialogue.referent",
+          "measurement.kind",
+          "dialogue.status_check"
+        ]
+      },
+      "maxItems": 5,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "dialogue_acts": {
+      "items": {
+        "enum": [
+          "STATE_REPORT",
+          "ADVICE_REQUEST",
+          "FACT_QUESTION",
+          "SOCIAL_CHAT",
+          "EMOTION",
+          "ACKNOWLEDGEMENT",
+          "FOLLOW_UP",
+          "CORRECTION",
+          "PREFERENCE",
+          "UNCERTAINTY",
+          "HYPOTHETICAL",
+          "QUOTED_EVENT",
+          "ACTION_REPORT",
+          "APP_CONTROL",
+          "AMBIGUOUS",
+          "OUT_OF_SCOPE",
+          "UNSUPPORTED_INSTRUCTION"
+        ]
+      },
+      "maxItems": 5,
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "findings": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "assertion": {
+            "enum": [
+              "PRESENT",
+              "ABSENT",
+              "UNKNOWN"
+            ]
+          },
+          "context_refs": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 0,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "evidence_text": {
+            "enum": [
+              "배터리 얼마나 남았어?"
+            ],
+            "type": "string"
+          },
+          "source_ref": {
+            "enum": [
+              "U1"
+            ]
+          },
+          "state_id": {
+            "enum": [
+              "STATE_ASCENT_FAST",
+              "STATE_DESCENT_FAST",
+              "STATE_ASCENT_NORMAL",
+              "STATE_DESCENT_NORMAL",
+              "STATE_FATIGUE",
+              "STATE_REST_REQUEST",
+              "STATE_RETURN_TIME",
+              "STATE_WATER_LOW",
+              "STATE_FOOD_LOW",
+              "STATE_GROUP_GAP",
+              "STATE_WET_FOOTING",
+              "STATE_HEAVY_LOAD",
+              "STATE_ROUTE_UNCERTAIN",
+              "STATE_JUNCTION",
+              "STATE_OFF_TRAIL",
+              "STATE_STALE_LOCATION",
+              "STATE_MARKER_MISSING",
+              "STATE_CLOSURE",
+              "STATE_SHORTCUT",
+              "STATE_DARK",
+              "STATE_NO_LIGHT",
+              "STATE_FOG",
+              "STATE_LOST",
+              "STATE_COMPANION_MISSING",
+              "STATE_ANKLE",
+              "STATE_KNEE",
+              "STATE_UNABLE_WALK",
+              "STATE_LIMB_DEFORMITY",
+              "STATE_BLEEDING",
+              "STATE_SEVERE_BLEEDING",
+              "STATE_HEAD_NECK",
+              "STATE_BREATHING",
+              "STATE_CHEST",
+              "STATE_UNRESPONSIVE",
+              "STATE_ARREST",
+              "STATE_HOT_DIZZY",
+              "STATE_HOT_CONFUSED",
+              "STATE_COLD_SHIVER",
+              "STATE_COLD_CONFUSED",
+              "STATE_ALLERGY_BREATH",
+              "STATE_STROKE_SIGNS",
+              "STATE_SEIZURE",
+              "STATE_SNAKE_BITE",
+              "STATE_WOUND",
+              "STATE_DATA_OFFLINE",
+              "STATE_BATTERY_LOW",
+              "STATE_CALL_FAILED",
+              "STATE_RESCUE_WAITING",
+              "STATE_THUNDER",
+              "STATE_FLOOD",
+              "STATE_CHOKING_MILD",
+              "STATE_CHOKING_SEVERE",
+              "STATE_CHOKING_UNCERTAIN",
+              "STATE_CHOKING_UNRESPONSIVE",
+              "STATE_HYPOGLYCEMIA_SUSPECTED",
+              "STATE_HYPOGLYCEMIA_ALERT",
+              "STATE_HYPOGLYCEMIA_SEVERE",
+              "STATE_BURN_THERMAL",
+              "STATE_BURN_HIGH_RISK"
+            ]
+          },
+          "subject_id": {
+            "enum": [
+              "self",
+              "companion_1"
+            ]
+          },
+          "temporality": {
+            "enum": [
+              "CURRENT",
+              "PAST_REMOTE",
+              "RECENT_RESOLVED",
+              "HYPOTHETICAL",
+              "UNKNOWN"
+            ]
+          }
+        },
+        "required": [
+          "state_id",
+          "subject_id",
+          "assertion",
+          "temporality",
+          "source_ref",
+          "evidence_text",
+          "context_refs"
+        ],
+        "type": "object"
+      },
+      "maxItems": 6,
+      "type": "array"
+    },
+    "query_ids": {
+      "items": {
+        "enum": [
+          "mountain.elevation",
+          "mountain.name",
+          "mountain.places",
+          "mountain.identity",
+          "route.description.1",
+          "route.description.2",
+          "route.description.3",
+          "route.remaining_distance",
+          "route.remaining_time",
+          "route.return",
+          "route.current_place",
+          "poi.water",
+          "poi.shelter",
+          "poi.exit",
+          "poi.sign",
+          "poi.reference024",
+          "session.battery",
+          "session.distance",
+          "session.elapsed",
+          "session.companions",
+          "session.last_advice",
+          "session.call",
+          "session.sms",
+          "session.data",
+          "conditions.weather_today",
+          "conditions.weather_tomorrow",
+          "conditions.closure",
+          "conditions.sunset",
+          "app.mute",
+          "app.repeat",
+          "app.record",
+          "ganwol.location",
+          "ganwol.unist",
+          "ganwol.deer_course",
+          "ganwol.parking",
+          "ganwol.facilities",
+          "ganwol.facility_open",
+          "ganwol.neighbor",
+          "ganwol.access_eta",
+          "ganwol.scope",
+          "ganwol.ambiguous_place"
+        ]
+      },
+      "maxItems": 8,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "response_kind": {
+      "enum": [
+        "GUIDE",
+        "FACT",
+        "SOCIAL",
+        "SCENERY",
+        "ACK",
+        "SUPPORT",
+        "CLARIFY",
+        "CONTROL",
+        "OUT_OF_SCOPE",
+        "BOUNDARY"
+      ]
+    },
+    "session_update": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "enum": [
+            "KEEP",
+            "ADD",
+            "CORRECT",
+            "RESOLVE"
+          ]
+        },
+        "report_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "op",
+        "report_ids"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "dialogue_acts",
+    "findings",
+    "session_update",
+    "query_ids",
+    "clarification_slots",
+    "response_kind"
+  ],
+  "type": "object"
+}

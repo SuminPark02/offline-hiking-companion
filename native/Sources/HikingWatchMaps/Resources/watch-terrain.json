@@ -1,0 +1,8 @@
+{
+  "westX": 0.858154296875,
+  "northY": 0.39404296875,
+  "eastX": 0.8587646484375,
+  "southY": 0.39453125,
+  "attribution": "Mapzen Terrain Tiles \u00b7 SRTM/GMTED2010 terrain data courtesy of the U.S. Geological Survey",
+  "source": "Same Mapzen/USGS DEM as the iPhone offline map; lightweight overview, not extra resolution."
+}

@@ -1,0 +1,9 @@
+Contains information from Wearable Device Dataset from Induced Stress and Structured Exercise Sessions, version 1.0.1, made available under the Open Data Commons Attribution License v1.0.
+
+Hongn, A., Bosch, F., Prado, L., & Bonomini, P. (2025). Wearable Device Dataset from Induced Stress and Structured Exercise Sessions (version 1.0.1). PhysioNet.
+Dataset: https://physionet.org/content/wearable-device-dataset/1.0.1/Wearable_Dataset/AEROBIC/S01/
+DOI: https://doi.org/10.13026/he0v-tf17
+Original publication: https://doi.org/10.1038/s41597-025-04845-9
+License: https://physionet.org/content/wearable-device-dataset/view-license/1.0.1/
+
+Only the HR.csv from AEROBIC/S01 is included, byte-for-byte unchanged. Playback is combined with independently synthetic route/sensors. This is not an Apple Watch or hiking recording.

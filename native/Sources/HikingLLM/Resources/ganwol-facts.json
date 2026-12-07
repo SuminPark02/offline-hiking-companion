@@ -1,0 +1,313 @@
+[
+  {
+    "id": "GW_mountain_name",
+    "query_id": "mountain.name",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_mountain_name",
+      "mountain_id": "ganwol",
+      "query_id": "mountain.name",
+      "source_refs": [
+        "ULSAN_GANWOL"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "이 데이터팩은 울주군 간월산을 대상으로 합니다.",
+      "value": {
+        "en": "Ganwolsan",
+        "ko": "간월산"
+      }
+    }
+  },
+  {
+    "id": "GW_mountain_elevation",
+    "query_id": "mountain.elevation",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_mountain_elevation",
+      "mountain_id": "ganwol",
+      "query_id": "mountain.elevation",
+      "source_refs": [
+        "ULSAN_GANWOL"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "공식 관광 자료에 기록된 간월산 해발 고도는 1,069m입니다.",
+      "unit": "m",
+      "value": 1069
+    }
+  },
+  {
+    "id": "GW_ganwol_location",
+    "query_id": "ganwol.location",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_ganwol_location",
+      "mountain_id": "ganwol",
+      "query_id": "ganwol.location",
+      "source_refs": [
+        "ULSAN_GANWOL"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "간월산은 울산광역시 울주군 상북면 이천리와 등억알프스리 사이에 있습니다.",
+      "value": {
+        "city": "울산광역시",
+        "county": "울주군",
+        "town": "상북면",
+        "villages": [
+          "이천리",
+          "등억알프스리"
+        ]
+      }
+    }
+  },
+  {
+    "id": "GW_mountain_identity",
+    "query_id": "mountain.identity",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_mountain_identity",
+      "mountain_id": "ganwol",
+      "query_id": "mountain.identity",
+      "source_refs": [
+        "KTO_GANWOLJAE"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "간월재는 간월산과 신불산 능선이 만나는 고개이며, 간월산 정상과 다른 지점입니다.",
+      "value": {
+        "mountain": "간월산",
+        "neighbor": "신불산",
+        "pass": "간월재"
+      }
+    }
+  },
+  {
+    "id": "GW_mountain_places",
+    "query_id": "mountain.places",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_mountain_places",
+      "mountain_id": "ganwol",
+      "query_id": "mountain.places",
+      "source_refs": [
+        "ULSAN_GANWOL"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "자료에 간월산·간월재·간월산장·배내고개·배내봉·간월공룡능선이 기록돼 있습니다. 지명 기록만으로 현재 위치를 확정하지 않습니다.",
+      "value": [
+        "간월산",
+        "간월재",
+        "간월산장",
+        "배내고개",
+        "배내봉",
+        "간월공룡능선"
+      ]
+    }
+  },
+  {
+    "id": "GW_route_description_1",
+    "query_id": "route.description.1",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_route_description_1",
+      "mountain_id": "ganwol",
+      "query_id": "route.description.1",
+      "route_id": "GW_COURSE_1",
+      "source_refs": [
+        "ULSAN_GANWOL"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "공식 자료의 간월산장 → 간월재 → 간월산 정상 코스는 왕복 7.4km, 왕복 3시간 20분으로 소개돼 있습니다. 현재 남은 거리·시간이나 통행 가능 여부를 뜻하지 않습니다.",
+      "value": {
+        "distance_basis": "ROUND_TRIP",
+        "distance_km": 7.4,
+        "duration_basis": "ROUND_TRIP_SOURCE_ESTIMATE",
+        "duration_min": 200,
+        "places": [
+          "간월산장",
+          "간월재",
+          "간월산 정상"
+        ]
+      }
+    }
+  },
+  {
+    "id": "GW_route_description_2",
+    "query_id": "route.description.2",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_route_description_2",
+      "mountain_id": "ganwol",
+      "query_id": "route.description.2",
+      "route_id": "GW_COURSE_2",
+      "source_refs": [
+        "ULSAN_GANWOL"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "공식 자료의 배내고개 → 배내봉 → 간월산 정상 코스는 왕복 8km, 왕복 3시간 10분으로 소개돼 있습니다. 현재 남은 거리·시간이나 통행 가능 여부를 뜻하지 않습니다.",
+      "value": {
+        "distance_basis": "ROUND_TRIP",
+        "distance_km": 8.0,
+        "duration_basis": "ROUND_TRIP_SOURCE_ESTIMATE",
+        "duration_min": 190,
+        "places": [
+          "배내고개",
+          "배내봉",
+          "간월산 정상"
+        ]
+      }
+    }
+  },
+  {
+    "id": "GW_route_description_3",
+    "query_id": "route.description.3",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_route_description_3",
+      "mountain_id": "ganwol",
+      "query_id": "route.description.3",
+      "route_id": "GW_COURSE_3",
+      "source_refs": [
+        "ULSAN_GANWOL"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "공식 자료의 간월산장 → 간월공룡능선 → 헬기장 → 간월산 정상 코스는 왕복 6km, 왕복 5시간 10분으로 소개돼 있습니다. 현재 남은 거리·시간이나 통행 가능 여부를 뜻하지 않습니다.",
+      "value": {
+        "distance_basis": "ROUND_TRIP",
+        "distance_km": 6.0,
+        "duration_basis": "ROUND_TRIP_SOURCE_ESTIMATE",
+        "duration_min": 310,
+        "places": [
+          "간월산장",
+          "간월공룡능선",
+          "헬기장",
+          "간월산 정상"
+        ]
+      }
+    }
+  },
+  {
+    "id": "GW_ganwol_deer_course",
+    "query_id": "ganwol.deer_course",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_ganwol_deer_course",
+      "mountain_id": "ganwol",
+      "query_id": "ganwol.deer_course",
+      "source_refs": [
+        "KTO_GANWOLJAE",
+        "ULSAN_PARKING"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "사슴농장 코스는 간월재로 접근하는 코스로 소개됩니다. 자료의 왕복 약 3시간은 간월재 기준이며 간월산 정상까지의 시간이나 개인 도착 예상 시간이 아닙니다.",
+      "value": {
+        "access": "사슴농장 코스",
+        "destination": "간월재",
+        "source_roundtrip_minutes": 180
+      }
+    }
+  },
+  {
+    "id": "GW_ganwol_parking",
+    "query_id": "ganwol.parking",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_ganwol_parking",
+      "mountain_id": "ganwol",
+      "query_id": "ganwol.parking",
+      "source_refs": [
+        "ULSAN_PARKING"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "사슴농장 코스 접근 주차장으로 배내2공영주차장(울주군 상북면 이천리 855)이 소개돼 있습니다. 현재 빈자리와 접근 도로 상태는 확인되지 않았습니다.",
+      "value": {
+        "address": "울산광역시 울주군 상북면 이천리 855",
+        "name": "배내2공영주차장"
+      }
+    }
+  },
+  {
+    "id": "GW_ganwol_facilities",
+    "query_id": "ganwol.facilities",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_ganwol_facilities",
+      "mountain_id": "ganwol",
+      "query_id": "ganwol.facilities",
+      "source_refs": [
+        "KTO_GANWOLJAE"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "관광 자료에 간월재휴게소와 등산로 입구·간월재의 화장실이 기록돼 있습니다. 현재 영업·식수·재고·대피 가능 여부와 도달 경로는 확인되지 않았습니다.",
+      "value": {
+        "rest_stop": "간월재휴게소",
+        "toilets_recorded": [
+          "등산로 입구",
+          "간월재"
+        ]
+      }
+    }
+  },
+  {
+    "id": "GW_ganwol_unist",
+    "query_id": "ganwol.unist",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_ganwol_unist",
+      "mountain_id": "ganwol",
+      "query_id": "ganwol.unist",
+      "source_refs": [
+        "UNIST_ADDRESS"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "UNIST 주소는 울주군 언양읍 유니스트길 50입니다. 간월산 산행 접근과 산행 구간을 나눠 계획해야 하며, 이 팩에는 UNIST부터의 검증된 이동 시간·교통편이 없습니다.",
+      "value": {
+        "address": "울산광역시 울주군 언양읍 유니스트길 50",
+        "name": "UNIST"
+      }
+    }
+  },
+  {
+    "id": "GW_ganwol_neighbor",
+    "query_id": "ganwol.neighbor",
+    "mountain_id": "ganwol",
+    "review_due": "2027-05-10",
+    "body": {
+      "current_navigation_verified": false,
+      "id": "GW_ganwol_neighbor",
+      "mountain_id": "ganwol",
+      "query_id": "ganwol.neighbor",
+      "source_refs": [
+        "KTO_GANWOLJAE"
+      ],
+      "status": "SOURCE_RECORDED_STATIC",
+      "text": "신불산은 간월재와 연결되는 인접 산으로만 다룹니다. 이 데이터팩으로 신불산 산행이나 종주 경로를 안내할 수는 없습니다.",
+      "value": {
+        "neighbor_reference": "신불산",
+        "supported_mountain": "간월산"
+      }
+    }
+  }
+]

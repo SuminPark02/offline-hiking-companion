@@ -1,0 +1,4184 @@
+[
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478400,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0,
+      "remainingMeters" : 591.2901206485257,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 0,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 650,
+        "latitude" : 35.5605214431,
+        "longitude" : 129.0434925839
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 0,
+      "steps" : 0,
+      "timestamp" : 1795478400,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 0
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478405,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.9131064922282263e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.0067648686505840236,
+      "remainingMeters" : 587.2901206479504,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 5,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 650.54,
+        "latitude" : 35.560512591853794,
+        "longitude" : 129.04353544417634
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 0.54,
+      "steps" : 6,
+      "timestamp" : 1795478405,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 6
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478410,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.15768639513035e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.01352973729728246,
+      "remainingMeters" : 583.2901206496726,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 10,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 651.08,
+        "latitude" : 35.56050374060758,
+        "longitude" : 129.04357830445267
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 1.08,
+      "steps" : 12,
+      "timestamp" : 1795478410,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 12
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478415,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.2445777341690246e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.020294605947866484,
+      "remainingMeters" : 579.2901206490974,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 15,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 651.63,
+        "latitude" : 35.56049488936137,
+        "longitude" : 129.04362116472902
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 1.63,
+      "steps" : 18,
+      "timestamp" : 1795478415,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 18
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478420,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.668524470540385e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.027059474598450504,
+      "remainingMeters" : 575.2901206485221,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 20,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 652.17,
+        "latitude" : 35.560486038115165,
+        "longitude" : 129.04366402500537
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 2.17,
+      "steps" : 24,
+      "timestamp" : 1795478420,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 24
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478425,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.0763462185307877e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.033824343249363314,
+      "remainingMeters" : 571.2901206477525,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 25,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 652.71,
+        "latitude" : 35.56047718686895,
+        "longitude" : 129.04370688528172
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 2.71,
+      "steps" : 30,
+      "timestamp" : 1795478425,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 30
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478430,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.4891643427774035e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.040589211895732974,
+      "remainingMeters" : 567.2901206496691,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 30,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 653.25,
+        "latitude" : 35.560468335622744,
+        "longitude" : 129.04374974555805
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 3.25,
+      "steps" : 36,
+      "timestamp" : 1795478430,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 36
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478435,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.7605763501850444e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.04735408054631699,
+      "remainingMeters" : 563.2901206490939,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 35,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 653.79,
+        "latitude" : 35.56045948437654,
+        "longitude" : 129.0437926058344
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 3.79,
+      "steps" : 43,
+      "timestamp" : 1795478435,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 43
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478440,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.3370488079077755e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.054118949196901016,
+      "remainingMeters" : 559.2901206485186,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 40,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 654.33,
+        "latitude" : 35.56045063313033,
+        "longitude" : 129.04383546611075
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 4.33,
+      "steps" : 49,
+      "timestamp" : 1795478440,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 49
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478445,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.078089017237799e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.06088381784781382,
+      "remainingMeters" : 555.290120647749,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 45,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 654.87,
+        "latitude" : 35.560441781884116,
+        "longitude" : 129.0438783263871
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 4.87,
+      "steps" : 55,
+      "timestamp" : 1795478445,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 55
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478450,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.9010912299197025,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.06274231587821533,
+      "remainingMeters" : 554.1912091231278,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 50,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 655.41,
+        "latitude" : 35.56045907993098,
+        "longitude" : 129.04391108634996
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 5.41,
+      "steps" : 61,
+      "timestamp" : 1795478450,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 61
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478455,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.364955703200076e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.07441355514615909,
+      "remainingMeters" : 547.2901206482675,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 55,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 655.95,
+        "latitude" : 35.56048628314268,
+        "longitude" : 129.04394002038646
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 5.95,
+      "steps" : 67,
+      "timestamp" : 1795478455,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 67
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478460,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.8818338152333757e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.08117842379590605,
+      "remainingMeters" : 543.2901206481872,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 60,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 656.48,
+        "latitude" : 35.56051348635438,
+        "longitude" : 129.04396895442295
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 6.48,
+      "steps" : 73,
+      "timestamp" : 1795478460,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 73
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478465,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.987101174116282e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.08794329244565299,
+      "remainingMeters" : 539.290120648107,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 65,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 657.02,
+        "latitude" : 35.56054068956608,
+        "longitude" : 129.04399788845944
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 7.02,
+      "steps" : 80,
+      "timestamp" : 1795478465,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 80
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478470,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.085338148550478e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.09470816109438951,
+      "remainingMeters" : 535.2901206486241,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 70,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 657.55,
+        "latitude" : 35.560567892777776,
+        "longitude" : 129.04402682249594
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 7.55,
+      "steps" : 86,
+      "timestamp" : 1795478470,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 86
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478475,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.1338948201147188,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.09955536878884874,
+      "remainingMeters" : 532.4240146261589,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 75,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 658.09,
+        "latitude" : 35.56059713309779,
+        "longitude" : 129.04405123258755
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 8.09,
+      "steps" : 92,
+      "timestamp" : 1795478475,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 92
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478480,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.3394959798795392e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.10823789839338231,
+      "remainingMeters" : 527.2901206487597,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 80,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 658.62,
+        "latitude" : 35.560631522548576,
+        "longitude" : 129.0440642076545
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 8.62,
+      "steps" : 98,
+      "timestamp" : 1795478480,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 98
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478485,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.733051605146437e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.11500276704406127,
+      "remainingMeters" : 523.2901206481283,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 85,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 659.15,
+        "latitude" : 35.56066591199937,
+        "longitude" : 129.04407718272142
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 9.15,
+      "steps" : 104,
+      "timestamp" : 1795478485,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 104
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478490,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.1453930868358278e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.12176763569218703,
+      "remainingMeters" : 519.2901206490067,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 90,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 659.68,
+        "latitude" : 35.56070030145016,
+        "longitude" : 129.04409015778833
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 9.68,
+      "steps" : 110,
+      "timestamp" : 1795478490,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 110
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478495,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.381384250143159e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.128532504342866,
+      "remainingMeters" : 515.2901206483753,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 95,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 660.21,
+        "latitude" : 35.56073469090096,
+        "longitude" : 129.04410313285527
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 10.21,
+      "steps" : 116,
+      "timestamp" : 1795478495,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 116
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478500,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0.8131981415256841,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.13392207983802507,
+      "remainingMeters" : 512.1033179035983,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 100,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 660.74,
+        "latitude" : 35.5607655968311,
+        "longitude" : 129.04412135834414
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 10.74,
+      "steps" : 123,
+      "timestamp" : 1795478500,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 123
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478505,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.851673826032697e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.14206224164212686,
+      "remainingMeters" : 507.29012064835246,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 105,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 661.27,
+        "latitude" : 35.560782851346275,
+        "longitude" : 129.0441601594793
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 11.27,
+      "steps" : 129,
+      "timestamp" : 1795478505,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 129
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478510,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.969804889940119e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.1488271102924491,
+      "remainingMeters" : 503.290120647932,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 110,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 661.79,
+        "latitude" : 35.560800105861446,
+        "longitude" : 129.04419896061447
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 11.79,
+      "steps" : 135,
+      "timestamp" : 1795478510,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 135
+  },
+  {
+    "batteryPercent" : 80,
+    "eventTime" : 1795478515,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.4730279165986173e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.1555919789395971,
+      "remainingMeters" : 499.2901206493884,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 115,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 662.31,
+        "latitude" : 35.560817360376625,
+        "longitude" : 129.0442377617496
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 12.31,
+      "steps" : 141,
+      "timestamp" : 1795478515,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 141
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478520,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.584234839607094e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.16235684759056024,
+      "remainingMeters" : 495.290120648589,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 120,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 662.84,
+        "latitude" : 35.5608346148918,
+        "longitude" : 129.04427656288476
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 12.84,
+      "steps" : 147,
+      "timestamp" : 1795478520,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 147
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478525,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.237240343198373e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.16912171624088249,
+      "remainingMeters" : 491.2901206481685,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 125,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 663.36,
+        "latitude" : 35.560851869406974,
+        "longitude" : 129.04431536401992
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 13.36,
+      "steps" : 153,
+      "timestamp" : 1795478525,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 153
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478530,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.3777726817324547,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.17186525749169446,
+      "remainingMeters" : 489.6678918109717,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 130,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 663.87,
+        "latitude" : 35.56085842126942,
+        "longitude" : 129.0443573806253
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 13.87,
+      "steps" : 160,
+      "timestamp" : 1795478530,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 160
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478535,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.7954601683182587e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.18265145354069315,
+      "remainingMeters" : 483.29012064782063,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 135,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 664.39,
+        "latitude" : 35.56085767127197,
+        "longitude" : 129.04440159097783
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 14.39,
+      "steps" : 166,
+      "timestamp" : 1795478535,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 166
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478540,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.3618341686564196e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.18941632218837612,
+      "remainingMeters" : 479.29012064896074,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 140,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 664.9,
+        "latitude" : 35.560856921274514,
+        "longitude" : 129.0444458013303
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 14.9,
+      "steps" : 172,
+      "timestamp" : 1795478540,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 172
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478545,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.5069692396059017e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.1961811908403783,
+      "remainingMeters" : 475.2901206475469,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 145,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 665.41,
+        "latitude" : 35.56085617127707,
+        "longitude" : 129.04449001168283
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 15.41,
+      "steps" : 178,
+      "timestamp" : 1795478545,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 178
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478550,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.9405955167337951e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.20294605948806127,
+      "remainingMeters" : 471.29012064868704,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 150,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 665.92,
+        "latitude" : 35.56085542127961,
+        "longitude" : 129.0445342220353
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 15.92,
+      "steps" : 184,
+      "timestamp" : 1795478550,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 184
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478555,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0.13822905010351608,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.20947715294225858,
+      "remainingMeters" : 467.42834961218796,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 155,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 666.43,
+        "latitude" : 35.56085467127967,
+        "longitude" : 129.04457843238765
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 16.43,
+      "steps" : 190,
+      "timestamp" : 1795478555,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 190
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478560,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.7598607736332294e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.21647579678691714,
+      "remainingMeters" : 463.29012064890367,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 160,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 666.94,
+        "latitude" : 35.560853921210345,
+        "longitude" : 129.04462264273602
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 16.94,
+      "steps" : 196,
+      "timestamp" : 1795478560,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 196
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478565,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.178772997052976e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2232406654379159,
+      "remainingMeters" : 459.2901206480832,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 165,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 667.44,
+        "latitude" : 35.56085317114102,
+        "longitude" : 129.04466685308438
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 17.44,
+      "steps" : 203,
+      "timestamp" : 1795478565,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 203
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478570,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 9.241058504834265e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2300055340889147,
+      "remainingMeters" : 455.2901206472627,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 170,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 667.94,
+        "latitude" : 35.560852421071694,
+        "longitude" : 129.04471106343274
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 17.94,
+      "steps" : 209,
+      "timestamp" : 1795478570,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 209
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478575,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.7300230199374284e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.23677040273556638,
+      "remainingMeters" : 451.2901206490126,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 175,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 668.44,
+        "latitude" : 35.56085167100237,
+        "longitude" : 129.04475527378108
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 18.44,
+      "steps" : 215,
+      "timestamp" : 1795478575,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 215
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478580,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.072006076972051e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2435352713865651,
+      "remainingMeters" : 447.2901206481921,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 180,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 668.94,
+        "latitude" : 35.56085092093304,
+        "longitude" : 129.04479948412944
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 18.94,
+      "steps" : 221,
+      "timestamp" : 1795478580,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 221
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478585,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.8986851573541796,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.24708905191737623,
+      "remainingMeters" : 445.18880532937044,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 185,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 669.43,
+        "latitude" : 35.560845673247066,
+        "longitude" : 129.04484283319795
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 19.43,
+      "steps" : 227,
+      "timestamp" : 1795478585,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 227
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478590,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.66712499170991e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2570650086832781,
+      "remainingMeters" : 439.2901206496758,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 190,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 669.92,
+        "latitude" : 35.560835447951675,
+        "longitude" : 129.04488522906942
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 19.92,
+      "steps" : 233,
+      "timestamp" : 1795478590,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 233
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478595,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.52830638496037e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.26382987733378344,
+      "remainingMeters" : 435.2901206491471,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 195,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478595,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478600,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.6105135592383973e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2705947459842888,
+      "remainingMeters" : 431.2901206486184,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 200,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.89,
+        "latitude" : 35.56081499736089,
+        "longitude" : 129.04497002081243
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.89,
+      "steps" : 246,
+      "timestamp" : 1795478600,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 246
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478605,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.749324196239996e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2773596146347941,
+      "remainingMeters" : 427.29012064808967,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 205,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 671.38,
+        "latitude" : 35.5608047720655,
+        "longitude" : 129.04501241668393
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 21.38,
+      "steps" : 252,
+      "timestamp" : 1795478605,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 252
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478610,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.1318067921954486e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.28412448328567924,
+      "remainingMeters" : 423.2901206473364,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 210,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 671.86,
+        "latitude" : 35.560794546770104,
+        "longitude" : 129.04505481255543
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 21.86,
+      "steps" : 258,
+      "timestamp" : 1795478610,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 258
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478615,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.855906187039699e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2908893519320159,
+      "remainingMeters" : 419.2901206492725,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 215,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 672.33,
+        "latitude" : 35.56078432147471,
+        "longitude" : 129.0450972084269
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 22.33,
+      "steps" : 264,
+      "timestamp" : 1795478615,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 264
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478620,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.170796103380785e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.2976542205825213,
+      "remainingMeters" : 415.2901206487438,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 220,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 672.81,
+        "latitude" : 35.56077409617932,
+        "longitude" : 129.0451396042984
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 22.81,
+      "steps" : 270,
+      "timestamp" : 1795478620,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 270
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478625,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.191239956651363,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.3007132285238241,
+      "remainingMeters" : 413.48135947406604,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 225,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 673.28,
+        "latitude" : 35.56076661017723,
+        "longitude" : 129.04518274251873
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 23.28,
+      "steps" : 276,
+      "timestamp" : 1795478625,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 276
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478630,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.803146354486485e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.31118395788176273,
+      "remainingMeters" : 407.29012064873245,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 230,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 673.75,
+        "latitude" : 35.560761385328654,
+        "longitude" : 129.0452264935119
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 23.75,
+      "steps" : 283,
+      "timestamp" : 1795478630,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 283
+  },
+  {
+    "batteryPercent" : 79,
+    "eventTime" : 1795478635,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.121330676791829e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.3179488265295722,
+      "remainingMeters" : 403.29012064979776,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 235,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 674.21,
+        "latitude" : 35.56075616048008,
+        "longitude" : 129.04527024450508
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 24.21,
+      "steps" : 289,
+      "timestamp" : 1795478635,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 289
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478640,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 240,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478595,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478645,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 245,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478600,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478650,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 250,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478605,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478655,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 255,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478610,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478660,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 260,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478615,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478665,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 265,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478620,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478670,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 270,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478625,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478675,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 275,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478630,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478680,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 280,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478635,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478685,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 285,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478640,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478690,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 290,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478645,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478695,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 295,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478650,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478700,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 300,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478655,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478705,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 305,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478660,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478710,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 310,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478665,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478715,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 315,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478670,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478720,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 320,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478675,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478725,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 325,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478680,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478730,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "message" : "GPS 정확도를 확인하고 있습니다. 현재 위치를 확인하세요.",
+      "status" : "uncertain"
+    },
+    "offsetSeconds" : 330,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 670.41,
+        "latitude" : 35.560825222656284,
+        "longitude" : 129.04492762494093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 20.41,
+      "steps" : 240,
+      "timestamp" : 1795478685,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 240
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478735,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 9.390079329925128e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.4532461995219914,
+      "remainingMeters" : 323.2901206496816,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 335,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 682.84,
+        "latitude" : 35.56070427089677,
+        "longitude" : 129.04615086155647
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 32.84,
+      "steps" : 412,
+      "timestamp" : 1795478735,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 412
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478740,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.1222614388736982,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.45642186508290394,
+      "remainingMeters" : 321.4123809770303,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 340,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 683.24,
+        "latitude" : 35.560698943569506,
+        "longitude" : 129.04619458836106
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 33.24,
+      "steps" : 418,
+      "timestamp" : 1795478740,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 418
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478745,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.433900950411628e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.4667759368242123,
+      "remainingMeters" : 315.29012064790857,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 345,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 683.63,
+        "latitude" : 35.56069309220349,
+        "longitude" : 129.04623821931574
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 33.63,
+      "steps" : 424,
+      "timestamp" : 1795478745,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 424
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478750,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.27078379819757e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.4735408054734472,
+      "remainingMeters" : 311.29012064813105,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 350,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 684.02,
+        "latitude" : 35.560687240837474,
+        "longitude" : 129.04628185027042
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 34.02,
+      "steps" : 430,
+      "timestamp" : 1795478750,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 430
+  },
+  {
+    "batteryPercent" : 78,
+    "eventTime" : 1795478755,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.7076056805776277e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.4803056741224648,
+      "remainingMeters" : 307.290120648482,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 355,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 684.4,
+        "latitude" : 35.56068138947146,
+        "longitude" : 129.0463254812251
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 34.4,
+      "steps" : 436,
+      "timestamp" : 1795478755,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 436
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478760,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.5533765866434818e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.48707054277169964,
+      "remainingMeters" : 303.2901206487045,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 360,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 684.78,
+        "latitude" : 35.56067553810544,
+        "longitude" : 129.04636911217978
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 34.78,
+      "steps" : 443,
+      "timestamp" : 1795478760,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 443
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478765,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.462852243595493,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.4896701956421718,
+      "remainingMeters" : 301.75297158927873,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 365,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 685.16,
+        "latitude" : 35.56066968668863,
+        "longitude" : 129.04641274311453
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 35.16,
+      "steps" : 449,
+      "timestamp" : 1795478765,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 449
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478770,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.0645669759341993e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5006002800720916,
+      "remainingMeters" : 295.2901206480129,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 370,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 685.53,
+        "latitude" : 35.560663835240106,
+        "longitude" : 129.04645637403684
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 35.53,
+      "steps" : 455,
+      "timestamp" : 1795478770,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 455
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478775,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.845267761066995e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5073651487215162,
+      "remainingMeters" : 291.2901206481232,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 375,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 685.9,
+        "latitude" : 35.56065798379159,
+        "longitude" : 129.04650000495914
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 35.9,
+      "steps" : 461,
+      "timestamp" : 1795478775,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 461
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478780,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.9594479661932157e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.514130017371158,
+      "remainingMeters" : 287.290120648105,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 380,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 686.27,
+        "latitude" : 35.56065213234307,
+        "longitude" : 129.04654363588145
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 36.27,
+      "steps" : 467,
+      "timestamp" : 1795478780,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 467
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478785,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.0736251869799445e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5208948860207999,
+      "remainingMeters" : 283.2901206480868,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 385,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 686.63,
+        "latitude" : 35.56064628089455,
+        "longitude" : 129.04658726680375
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 36.63,
+      "steps" : 473,
+      "timestamp" : 1795478785,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 473
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478790,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.8034457490830746,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5229185198583042,
+      "remainingMeters" : 282.09356595216053,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 390,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 686.99,
+        "latitude" : 35.56062530696804,
+        "longitude" : 129.04662037080104
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 36.99,
+      "steps" : 480,
+      "timestamp" : 1795478790,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 480
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478795,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.627921900313081e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5344246233189155,
+      "remainingMeters" : 275.2901206487412,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 395,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 687.35,
+        "latitude" : 35.56059787852928,
+        "longitude" : 129.04664898174062
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 37.35,
+      "steps" : 486,
+      "timestamp" : 1795478795,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 486
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478800,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.019696154278266e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5411894919680377,
+      "remainingMeters" : 271.29012064903037,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 400,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 687.7,
+        "latitude" : 35.56057045009052,
+        "longitude" : 129.0466775926802
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 37.7,
+      "steps" : 492,
+      "timestamp" : 1795478800,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 492
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478805,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.523491160225829e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5479543606181787,
+      "remainingMeters" : 267.29012064871705,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 405,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 688.05,
+        "latitude" : 35.56054302165176,
+        "longitude" : 129.04670620361978
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 38.05,
+      "steps" : 498,
+      "timestamp" : 1795478805,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 498
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478810,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.91530461543841e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5547192292673009,
+      "remainingMeters" : 263.29012064900616,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 410,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 688.39,
+        "latitude" : 35.560515593213005,
+        "longitude" : 129.04673481455936
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 38.39,
+      "steps" : 504,
+      "timestamp" : 1795478810,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 504
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478815,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.419073964414438e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5614840979174418,
+      "remainingMeters" : 259.2901206486929,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 415,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 688.73,
+        "latitude" : 35.56048816477424,
+        "longitude" : 129.04676342549894
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 38.73,
+      "steps" : 510,
+      "timestamp" : 1795478815,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 510
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478820,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.108894704130459e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.568248966566564,
+      "remainingMeters" : 255.290120648982,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 420,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 689.07,
+        "latitude" : 35.560460736335486,
+        "longitude" : 129.04679203643852
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 39.07,
+      "steps" : 516,
+      "timestamp" : 1795478820,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 516
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478825,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.3146859084596483e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.575013835216705,
+      "remainingMeters" : 251.29012064866868,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 425,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 689.4,
+        "latitude" : 35.56043330789672,
+        "longitude" : 129.0468206473781
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 39.4,
+      "steps" : 523,
+      "timestamp" : 1795478825,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 523
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478830,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.2420316391596906,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5796781599121592,
+      "remainingMeters" : 248.53215153674972,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 430,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 689.74,
+        "latitude" : 35.56040350351585,
+        "longitude" : 129.04684341416262
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 39.74,
+      "steps" : 529,
+      "timestamp" : 1795478830,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 529
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478835,
+    "heartRate" : 124,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.64866097367365e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5885435725159116,
+      "remainingMeters" : 243.290120648678,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 435,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 690.06,
+        "latitude" : 35.56036842327991,
+        "longitude" : 129.0468532038149
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 40.06,
+      "steps" : 535,
+      "timestamp" : 1795478835,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 535
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478840,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.144205417982484e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.5953084411656806,
+      "remainingMeters" : 239.2901206485846,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 440,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 690.39,
+        "latitude" : 35.560333343043965,
+        "longitude" : 129.04686299346713
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 40.39,
+      "steps" : 541,
+      "timestamp" : 1795478840,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 541
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478845,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.711996542691409e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6020733098151093,
+      "remainingMeters" : 235.2901206486925,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 445,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 690.71,
+        "latitude" : 35.560298262808026,
+        "longitude" : 129.0468727831194
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 40.71,
+      "steps" : 547,
+      "timestamp" : 1795478845,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 547
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478850,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.268930854506234e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.608838178465841,
+      "remainingMeters" : 231.29012064802993,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 450,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 691.02,
+        "latitude" : 35.56026318257208,
+        "longitude" : 129.04688257277166
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 41.02,
+      "steps" : 553,
+      "timestamp" : 1795478850,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 553
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478855,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 9.072654457096052e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.615603047114307,
+      "remainingMeters" : 227.29012064870705,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 455,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 691.34,
+        "latitude" : 35.56022810233614,
+        "longitude" : 129.0468923624239
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 41.34,
+      "steps" : 560,
+      "timestamp" : 1795478855,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 560
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478860,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.220989904394081,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6186117419634666,
+      "remainingMeters" : 225.5111091083529,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 460,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 691.65,
+        "latitude" : 35.56019260637689,
+        "longitude" : 129.04689891041588
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 41.65,
+      "steps" : 566,
+      "timestamp" : 1795478860,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 566
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478865,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.968047790494695e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6291327844136031,
+      "remainingMeters" : 219.2901206486634,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 465,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 691.95,
+        "latitude" : 35.5601567774233,
+        "longitude" : 129.04690286183822
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 41.95,
+      "steps" : 572,
+      "timestamp" : 1795478865,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 572
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478870,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.5727327311322638e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6358976530633167,
+      "remainingMeters" : 215.29012064860285,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 470,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 692.26,
+        "latitude" : 35.56012094846972,
+        "longitude" : 129.0469068132606
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 42.26,
+      "steps" : 578,
+      "timestamp" : 1795478870,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 578
+  },
+  {
+    "batteryPercent" : 77,
+    "eventTime" : 1795478875,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.822583434090637e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6426625217130301,
+      "remainingMeters" : 211.29012064854237,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 475,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 692.56,
+        "latitude" : 35.56008511951613,
+        "longitude" : 129.04691076468296
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 42.56,
+      "steps" : 584,
+      "timestamp" : 1795478875,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 584
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478880,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.238890278565864e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.649427390362355,
+      "remainingMeters" : 207.2901206487116,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 480,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 692.85,
+        "latitude" : 35.560049290562546,
+        "longitude" : 129.0469147161053
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 42.85,
+      "steps" : 590,
+      "timestamp" : 1795478880,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 590
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478885,
+    "heartRate" : 123,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.99357964706333e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6561922590120686,
+      "remainingMeters" : 203.29012064865105,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 485,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 693.15,
+        "latitude" : 35.56001346160896,
+        "longitude" : 129.04691866752768
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 43.15,
+      "steps" : 596,
+      "timestamp" : 1795478885,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 596
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478890,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0.9362204933543348,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6613737765388782,
+      "remainingMeters" : 200.2263405250813,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 490,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 693.44,
+        "latitude" : 35.5599776007744,
+        "longitude" : 129.04692147998009
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 43.44,
+      "steps" : 603,
+      "timestamp" : 1795478890,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 603
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478895,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 9.255788240459978e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6697219963118938,
+      "remainingMeters" : 195.29012064829453,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 495,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 693.72,
+        "latitude" : 35.55994163560933,
+        "longitude" : 129.0469205651526
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 43.72,
+      "steps" : 609,
+      "timestamp" : 1795478895,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 609
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478900,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 9.274689387050797e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6764868649610559,
+      "remainingMeters" : 191.29012064856005,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 500,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 694.01,
+        "latitude" : 35.55990567044426,
+        "longitude" : 129.04691965032512
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 44.01,
+      "steps" : 615,
+      "timestamp" : 1795478900,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 615
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478905,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.1009613230931328e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.683251733610308,
+      "remainingMeters" : 187.29012064877236,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 505,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 694.29,
+        "latitude" : 35.55986970527919,
+        "longitude" : 129.04691873549763
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 44.29,
+      "steps" : 621,
+      "timestamp" : 1795478905,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 621
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478910,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.909316694202541e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.690016602260896,
+      "remainingMeters" : 183.29012064819472,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 510,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 694.57,
+        "latitude" : 35.559833740114115,
+        "longitude" : 129.04691782067013
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 44.57,
+      "steps" : 627,
+      "timestamp" : 1795478910,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 627
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478915,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.2083057522967946e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6967814709101481,
+      "remainingMeters" : 179.29012064840703,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 515,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 694.84,
+        "latitude" : 35.55979777494905,
+        "longitude" : 129.04691690584264
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 44.84,
+      "steps" : 633,
+      "timestamp" : 1795478915,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 633
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478920,
+    "heartRate" : 122,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.5975836758947337,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.6991532643624317,
+      "remainingMeters" : 177.88770261185283,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 520,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 695.11,
+        "latitude" : 35.55976180978401,
+        "longitude" : 129.04691599101486
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 45.11,
+      "steps" : 640,
+      "timestamp" : 1795478920,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 640
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478925,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.71544725191165e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7103112082090478,
+      "remainingMeters" : 171.29012064859774,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 525,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 695.38,
+        "latitude" : 35.55972584461898,
+        "longitude" : 129.04691507618693
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 45.38,
+      "steps" : 646,
+      "timestamp" : 1795478925,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 646
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478930,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.1934440526176593e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7170760768586995,
+      "remainingMeters" : 167.2901206485738,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 530,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 695.65,
+        "latitude" : 35.559689879453956,
+        "longitude" : 129.04691416135898
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 45.65,
+      "steps" : 652,
+      "timestamp" : 1795478930,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 652
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478935,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.328566174089459e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7238409455083511,
+      "remainingMeters" : 163.29012064854987,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 535,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 695.91,
+        "latitude" : 35.55965391428893,
+        "longitude" : 129.04691324653103
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 45.91,
+      "steps" : 658,
+      "timestamp" : 1795478935,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 658
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478940,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.1853720962052772e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7306058141579128,
+      "remainingMeters" : 159.2901206485791,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 540,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 696.17,
+        "latitude" : 35.559617949123904,
+        "longitude" : 129.0469123317031
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 46.17,
+      "steps" : 664,
+      "timestamp" : 1795478940,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 664
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478945,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0.2589553052505911,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7369327334244913,
+      "remainingMeters" : 155.5490757921104,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 545,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 696.43,
+        "latitude" : 35.55958200350172,
+        "longitude" : 129.04691185085434
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 46.43,
+      "steps" : 670,
+      "timestamp" : 1795478945,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 670
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478950,
+    "heartRate" : 121,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.742592226403214e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7441355514569199,
+      "remainingMeters" : 151.2901206487063,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 550,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 696.69,
+        "latitude" : 35.559546340208854,
+        "longitude" : 129.04691763956876
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 46.69,
+      "steps" : 676,
+      "timestamp" : 1795478950,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 676
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478955,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.09567626200543e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7509004201066148,
+      "remainingMeters" : 147.2901206486568,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 555,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 696.94,
+        "latitude" : 35.55951067691599,
+        "longitude" : 129.04692342828318
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 46.94,
+      "steps" : 683,
+      "timestamp" : 1795478955,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 683
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478960,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.448756747386203e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7576652887563097,
+      "remainingMeters" : 143.29012064860729,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 560,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 697.19,
+        "latitude" : 35.55947501362313,
+        "longitude" : 129.0469292169976
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 47.19,
+      "steps" : 689,
+      "timestamp" : 1795478960,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 689
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478965,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.801841759549979e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7644301574060045,
+      "remainingMeters" : 139.29012064855777,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 565,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 697.44,
+        "latitude" : 35.559439350330265,
+        "longitude" : 129.04693500571202
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 47.44,
+      "steps" : 695,
+      "timestamp" : 1795478965,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 695
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478970,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.154924818609802e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7711950260556995,
+      "remainingMeters" : 135.29012064850826,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 570,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 697.68,
+        "latitude" : 35.5594036870374,
+        "longitude" : 129.04694079442643
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 47.68,
+      "steps" : 701,
+      "timestamp" : 1795478970,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 701
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478975,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.508007629428754e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7779598947053942,
+      "remainingMeters" : 131.2901206484588,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 575,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 697.93,
+        "latitude" : 35.55936802374454,
+        "longitude" : 129.04694658314085
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 47.93,
+      "steps" : 707,
+      "timestamp" : 1795478975,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 707
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478980,
+    "heartRate" : 120,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.861085789353803e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7847247633550891,
+      "remainingMeters" : 127.2901206484093,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 580,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 698.17,
+        "latitude" : 35.55933236045168,
+        "longitude" : 129.04695237185527
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 48.17,
+      "steps" : 713,
+      "timestamp" : 1795478980,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 713
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478985,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 9.214177653742016e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.791489632004784,
+      "remainingMeters" : 123.29012064835979,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 585,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 698.41,
+        "latitude" : 35.559296697158814,
+        "longitude" : 129.0469581605697
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 48.41,
+      "steps" : 720,
+      "timestamp" : 1795478985,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 720
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478990,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 9.567256558705226e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.7982545006544787,
+      "remainingMeters" : 119.29012064831034,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 590,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 698.64,
+        "latitude" : 35.55926103386595,
+        "longitude" : 129.0469639492841
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 48.64,
+      "steps" : 726,
+      "timestamp" : 1795478990,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 726
+  },
+  {
+    "batteryPercent" : 76,
+    "eventTime" : 1795478995,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.309663785035874e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.805019369304164,
+      "remainingMeters" : 115.29012064826651,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 595,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 698.88,
+        "latitude" : 35.5592251055585,
+        "longitude" : 129.0469655278076
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 48.88,
+      "steps" : 732,
+      "timestamp" : 1795478995,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 732
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479000,
+    "heartRate" : 119,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.1056240217962792e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.811784237953488,
+      "remainingMeters" : 111.2901206484363,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 600,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 699.11,
+        "latitude" : 35.5591891423391,
+        "longitude" : 129.04696655169766
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 49.11,
+      "steps" : 738,
+      "timestamp" : 1795479000,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 738
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479005,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.719100511376114e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8185491066029127,
+      "remainingMeters" : 107.29012064854652,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 605,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 699.34,
+        "latitude" : 35.559153179119704,
+        "longitude" : 129.04696757558776
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 49.34,
+      "steps" : 744,
+      "timestamp" : 1795479005,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 744
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479010,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.618046060568952e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8253139752523373,
+      "remainingMeters" : 103.2901206486568,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 610,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 699.57,
+        "latitude" : 35.55911721590031,
+        "longitude" : 129.04696859947785
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 49.57,
+      "steps" : 750,
+      "timestamp" : 1795479010,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 750
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479015,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.955197607392373e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8320788439017621,
+      "remainingMeters" : 99.29012064876702,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 615,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 699.79,
+        "latitude" : 35.55908125268091,
+        "longitude" : 129.04696962336794
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 49.79,
+      "steps" : 756,
+      "timestamp" : 1795479015,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 756
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479020,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.1410742221864804e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.838843712551086,
+      "remainingMeters" : 95.2901206489368,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 620,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 700.02,
+        "latitude" : 35.559045289461515,
+        "longitude" : 129.046970647258
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 50.02,
+      "steps" : 763,
+      "timestamp" : 1795479020,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 763
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479025,
+    "heartRate" : 118,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.25653487742577e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8456085812018467,
+      "remainingMeters" : 91.29012064825713,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 625,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 700.24,
+        "latitude" : 35.55900932624211,
+        "longitude" : 129.0469716711481
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 50.24,
+      "steps" : 769,
+      "timestamp" : 1795479025,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 769
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479030,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.0806216841081962e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8523734498512713,
+      "remainingMeters" : 87.2901206483674,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 630,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 700.46,
+        "latitude" : 35.558973363022716,
+        "longitude" : 129.0469726950382
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 50.46,
+      "steps" : 775,
+      "timestamp" : 1795479030,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 775
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479035,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.417784081906911e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.859138318500696,
+      "remainingMeters" : 83.29012064847768,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 635,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 700.68,
+        "latitude" : 35.55893739980332,
+        "longitude" : 129.04697371892829
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 50.68,
+      "steps" : 781,
+      "timestamp" : 1795479035,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 781
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479040,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.194818904500288e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.86590318715002,
+      "remainingMeters" : 79.29012064864742,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 640,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 700.9,
+        "latitude" : 35.55890143658392,
+        "longitude" : 129.04697474281835
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 50.9,
+      "steps" : 787,
+      "timestamp" : 1795479040,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 787
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479045,
+    "heartRate" : 117,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.611029728771987e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8726680557994447,
+      "remainingMeters" : 75.29012064875769,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 645,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 701.11,
+        "latitude" : 35.55886547336453,
+        "longitude" : 129.04697576670844
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 51.11,
+      "steps" : 793,
+      "timestamp" : 1795479045,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 793
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479050,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.261396176392932e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8794329244488693,
+      "remainingMeters" : 71.29012064886797,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 650,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 701.33,
+        "latitude" : 35.55882951014513,
+        "longitude" : 129.04697679059853
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 51.33,
+      "steps" : 800,
+      "timestamp" : 1795479050,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 800
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479055,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.880371091816182e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8861977930996299,
+      "remainingMeters" : 67.29012064818835,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 655,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 701.54,
+        "latitude" : 35.55879354692573,
+        "longitude" : 129.04697781448863
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 51.54,
+      "steps" : 806,
+      "timestamp" : 1795479055,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 806
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479060,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.2485639237300431e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8929626617489539,
+      "remainingMeters" : 63.290120648358084,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 660,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 701.75,
+        "latitude" : 35.55875758370633,
+        "longitude" : 129.0469788383787
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 51.75,
+      "steps" : 812,
+      "timestamp" : 1795479060,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 812
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479065,
+    "heartRate" : 116,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.148467098582732e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.8997275303983786,
+      "remainingMeters" : 59.29012064846836,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 665,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 701.96,
+        "latitude" : 35.558721620486935,
+        "longitude" : 129.04697986226878
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 51.96,
+      "steps" : 818,
+      "timestamp" : 1795479065,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 818
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479070,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.8870998059278955e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9064923990478034,
+      "remainingMeters" : 55.29012064857852,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 670,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 702.17,
+        "latitude" : 35.55868565726754,
+        "longitude" : 129.04698088615888
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 52.17,
+      "steps" : 824,
+      "timestamp" : 1795479070,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 824
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479075,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.525897577798407e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.913257267697228,
+      "remainingMeters" : 51.2901206486888,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 675,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 702.38,
+        "latitude" : 35.55864969404814,
+        "longitude" : 129.04698191004897
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 52.38,
+      "steps" : 830,
+      "timestamp" : 1795479075,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 830
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479080,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.2863091340355499e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9200221363466526,
+      "remainingMeters" : 47.290120648799075,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 680,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 702.59,
+        "latitude" : 35.558613730828746,
+        "longitude" : 129.04698293393906
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 52.59,
+      "steps" : 836,
+      "timestamp" : 1795479080,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 836
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479085,
+    "heartRate" : 115,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 6.685905616742155e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9267870049973126,
+      "remainingMeters" : 43.29012064817891,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 685,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 702.8,
+        "latitude" : 35.55857776760934,
+        "longitude" : 129.04698395782913
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 52.8,
+      "steps" : 843,
+      "timestamp" : 1795479085,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 843
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479090,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 3.487163905867879e-11,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9335518736467373,
+      "remainingMeters" : 39.29012064828919,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 690,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 703,
+        "latitude" : 35.55854180438995,
+        "longitude" : 129.04698498171922
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 53,
+      "steps" : 849,
+      "timestamp" : 1795479090,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 849
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479095,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.98848076212012e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9403167422961619,
+      "remainingMeters" : 35.290120648399466,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 695,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 703.21,
+        "latitude" : 35.55850584117055,
+        "longitude" : 129.0469860056093
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 53.21,
+      "steps" : 855,
+      "timestamp" : 1795479095,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 855
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479100,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.2325681105828578e-09,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9470816109455867,
+      "remainingMeters" : 31.290120648509628,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 700,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 703.41,
+        "latitude" : 35.558469877951154,
+        "longitude" : 129.0469870294994
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 53.41,
+      "steps" : 861,
+      "timestamp" : 1795479100,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 861
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479105,
+    "heartRate" : 114,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 7.040402401111162e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9538464795949106,
+      "remainingMeters" : 27.290120648679476,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 705,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 703.62,
+        "latitude" : 35.55843391473176,
+        "longitude" : 129.04698805338947
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 53.62,
+      "steps" : 867,
+      "timestamp" : 1795479105,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 867
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479110,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.9119531040280977,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9556866058974057,
+      "remainingMeters" : 26.20207214526863,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 710,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 703.82,
+        "latitude" : 35.558405603784244,
+        "longitude" : 129.04701108064233
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 53.82,
+      "steps" : 873,
+      "timestamp" : 1795479110,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 873
+  },
+  {
+    "batteryPercent" : 75,
+    "eventTime" : 1795479115,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 8.284267723658969e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9673762168957242,
+      "remainingMeters" : 19.290120647738604,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 715,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 704.02,
+        "latitude" : 35.55838015210241,
+        "longitude" : 129.04704232943527
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 54.02,
+      "steps" : 880,
+      "timestamp" : 1795479115,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 880
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479120,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 5.043809859068542e-10,
+      "message" : "저장한 경로를 따라 이동하세요.",
+      "progress" : 0.9741410855432534,
+      "remainingMeters" : 15.290120648969605,
+      "status" : "onRoute"
+    },
+    "offsetSeconds" : 720,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 704.23,
+        "latitude" : 35.55835470042057,
+        "longitude" : 129.04707357822818
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 54.23,
+      "steps" : 886,
+      "timestamp" : 1795479120,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 886
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479125,
+    "heartRate" : 113,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 1.1552230979310077e-09,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 0.9809059541938456,
+      "remainingMeters" : 11.290120648389461,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 725,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 704.43,
+        "latitude" : 35.55832192360652,
+        "longitude" : 129.04709107023456
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 54.43,
+      "steps" : 892,
+      "timestamp" : 1795479125,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 892
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479130,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 4.5621580150486183e-10,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 0.987670822843242,
+      "remainingMeters" : 7.290120648516449,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 730,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 704.63,
+        "latitude" : 35.558288441340224,
+        "longitude" : 129.04710723738347
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 54.63,
+      "steps" : 898,
+      "timestamp" : 1795479130,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 898
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479135,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 2.427920854833592e-10,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 0.9944356914926384,
+      "remainingMeters" : 3.2901206486434376,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 735,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 704.83,
+        "latitude" : 35.55825495907393,
+        "longitude" : 129.04712340453239
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 54.83,
+      "steps" : 904,
+      "timestamp" : 1795479135,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 904
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479140,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 740,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479140,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479145,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 745,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479145,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479150,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 750,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479150,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479155,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 755,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479155,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479160,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 760,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479160,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479165,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 765,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479165,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479170,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 770,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479170,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479175,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 775,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479175,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  },
+  {
+    "batteryPercent" : 74,
+    "eventTime" : 1795479180,
+    "heartRate" : 112,
+    "helpRequested" : false,
+    "navigation" : {
+      "distanceFromTrail" : 0,
+      "message" : "선택한 경로의 도착 지점에 도착했습니다.",
+      "progress" : 1,
+      "remainingMeters" : 0,
+      "status" : "arrived"
+    },
+    "offsetSeconds" : 780,
+    "sensor" : {
+      "coordinate" : {
+        "elevation" : 705,
+        "latitude" : 35.5582274189,
+        "longitude" : 129.0471367025
+      },
+      "horizontalAccuracy" : 5,
+      "relativeAltitude" : 55,
+      "steps" : 909,
+      "timestamp" : 1795479180,
+      "verticalAccuracy" : 10
+    },
+    "steps" : 909
+  }
+]

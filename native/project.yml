@@ -1,0 +1,144 @@
+name: OfflineHiking
+options:
+  deploymentTarget:
+    iOS: '17.0'
+    watchOS: '10.0'
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    CODE_SIGN_STYLE: Automatic
+    CURRENT_PROJECT_VERSION: '1'
+    MARKETING_VERSION: '1.0'
+  configs:
+    Release:
+      SWIFT_OPTIMIZATION_LEVEL: -Osize
+      DEAD_CODE_STRIPPING: true
+      COPY_PHASE_STRIP: true
+      ENABLE_TESTABILITY: false
+packages:
+  HikingCore:
+    path: .
+targets:
+  OfflineHiking:
+    type: application
+    platform: iOS
+    sources:
+    - path: iOS
+      excludes:
+      - Info.plist
+    - path: Shared
+    info:
+      path: iOS/Info.plist
+      properties:
+        CFBundleDevelopmentRegion: ko
+        CFBundleExecutable: $(EXECUTABLE_NAME)
+        CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
+        CFBundleInfoDictionaryVersion: '6.0'
+        CFBundleName: $(PRODUCT_NAME)
+        CFBundlePackageType: APPL
+        CFBundleShortVersionString: '1.0'
+        CFBundleVersion: '1'
+        CFBundleDisplayName: offline hiking
+        LSRequiresIPhoneOS: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+        - UIInterfaceOrientationPortrait
+        NSLocationWhenInUseUsageDescription: 산행 중 현재 위치와 경로 이탈 여부를 안내하고 이동 기록을 저장합니다.
+        NSMotionUsageDescription: 산행 걸음 수와 기압 기반 상대 고도 변화를 표시합니다.
+        NSLocalNetworkUsageDescription: 개발용 로컬 서버에서 경로와 지도를 받고 산행 기록을 동기화합니다.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UIBackgroundModes:
+        - location
+        CFBundleDocumentTypes:
+        - CFBundleTypeName: GPS Exchange Format
+          LSHandlerRank: Alternate
+          LSItemContentTypes:
+          - com.topografix.gpx
+        UTImportedTypeDeclarations:
+        - UTTypeIdentifier: com.topografix.gpx
+          UTTypeDescription: GPX route
+          UTTypeConformsTo:
+          - public.xml
+          UTTypeTagSpecification:
+            public.filename-extension:
+            - gpx
+            public.mime-type:
+            - application/gpx+xml
+        NSMicrophoneUsageDescription: 버디에게 음성으로 질문할 때 마이크를 사용합니다. 음성 파일은 저장하지 않습니다.
+        NSSpeechRecognitionUsageDescription: 말한 질문을 기기 내에서 한국어 텍스트로 변환합니다. 온디바이스 인식을
+          지원할 때만 사용합니다.
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.OfflineHiking
+        TARGETED_DEVICE_FAMILY: '1'
+    dependencies:
+    - package: HikingCore
+    - package: HikingCore
+      product: HikingOfflineMaps
+    - package: HikingCore
+      product: HikingLLM
+    - target: HikingWatch
+      embed: true
+  HikingWatch:
+    type: application
+    platform: watchOS
+    sources:
+    - path: Watch
+      excludes:
+      - Info.plist
+      - Watch.entitlements
+    - path: Shared
+    info:
+      path: Watch/Info.plist
+      properties:
+        CFBundleDevelopmentRegion: ko
+        CFBundleExecutable: $(EXECUTABLE_NAME)
+        CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
+        CFBundleInfoDictionaryVersion: '6.0'
+        CFBundleName: $(PRODUCT_NAME)
+        CFBundlePackageType: APPL
+        CFBundleShortVersionString: '1.0'
+        CFBundleVersion: '1'
+        CFBundleDisplayName: offline hiking
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: com.example.OfflineHiking
+        WKWatchOnly: false
+        NSHealthShareUsageDescription: 등산 운동 중 측정한 심박수를 산행 화면과 iPhone에 표시합니다.
+        NSHealthUpdateUsageDescription: 실시간 심박수 측정을 위한 운동 세션을 사용합니다. 운동 기록은 자동 저장하지
+          않습니다.
+        WKBackgroundModes:
+        - workout-processing
+        NSMicrophoneUsageDescription: 버디에게 음성으로 질문하기 위해 녹음합니다. 음성은 연결된 iPhone에서 인식한
+          뒤 삭제합니다.
+        NSLocationWhenInUseUsageDescription: 오프라인 등산 지도 위에 내 위치를 표시하기 위해 위치를 사용합니다.
+    entitlements:
+      path: Watch/Watch.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.OfflineHiking.watchkitapp
+        TARGETED_DEVICE_FAMILY: '4'
+        SKIP_INSTALL: true
+    dependencies:
+    - package: HikingCore
+    - package: HikingCore
+      product: HikingWatchMaps
+schemes:
+  OfflineHiking:
+    build:
+      targets:
+        OfflineHiking: all
+    run:
+      config: Debug
+  HikingWatch:
+    build:
+      targets:
+        HikingWatch: all
+    run:
+      config: Debug

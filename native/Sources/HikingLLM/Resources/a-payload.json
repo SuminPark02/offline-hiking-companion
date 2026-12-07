@@ -1,0 +1,110 @@
+{
+  "active_reports": [],
+  "derived_location_context": null,
+  "entities": [
+    {
+      "id": "self",
+      "role": "SELF"
+    },
+    {
+      "id": "companion_1",
+      "role": "COMPANION"
+    }
+  ],
+  "history": [],
+  "observations": {
+    "connectivity": {
+      "data_network": "UNKNOWN",
+      "emergency_call": "UNKNOWN",
+      "observed_at": null,
+      "sms": "UNKNOWN",
+      "source_ref": "NET1"
+    },
+    "environment": {
+      "closure_status": "UNKNOWN",
+      "observed_at": null,
+      "source_ref": "ENV1",
+      "weather_status": "UNKNOWN",
+      "weather_summary": null
+    },
+    "location": {
+      "accuracy_m": null,
+      "crs": "WGS84",
+      "fix_status": "UNAVAILABLE",
+      "latitude": null,
+      "longitude": null,
+      "map_match": "UNKNOWN",
+      "matched_edge_id": null,
+      "observed_at": null,
+      "source_ref": "LOC1"
+    },
+    "resources": {
+      "battery_percent": null,
+      "companion_count": null,
+      "companions_known": false,
+      "equipment": [],
+      "equipment_known": false,
+      "source_ref": "RES1"
+    },
+    "sensor_state": {
+      "fast_pace_duration_min": null,
+      "heart_rate_bpm": null,
+      "observed_at": null,
+      "pace_policy_version": null,
+      "pace_status": "UNKNOWN",
+      "phase": "UNKNOWN",
+      "quality": "UNAVAILABLE",
+      "source_ref": "S1",
+      "walking_speed_kmh": null
+    },
+    "trip": {
+      "goal": null,
+      "mountain_id": "ganwol",
+      "return_deadline": null,
+      "selected_route_id": null,
+      "source_ref": "T1",
+      "started_at": null
+    }
+  },
+  "recent_assistant_questions": [],
+  "reference_time": null,
+  "state_history_20min": [
+    {
+      "minutes_ago": 20,
+      "range_minutes": [
+        15,
+        20
+      ],
+      "status": "MISSING"
+    },
+    {
+      "minutes_ago": 15,
+      "range_minutes": [
+        10,
+        15
+      ],
+      "status": "MISSING"
+    },
+    {
+      "minutes_ago": 10,
+      "range_minutes": [
+        5,
+        10
+      ],
+      "status": "MISSING"
+    },
+    {
+      "minutes_ago": 5,
+      "range_minutes": [
+        0,
+        5
+      ],
+      "status": "MISSING"
+    }
+  ],
+  "user_text": {
+    "entered_at": null,
+    "source_ref": "U1",
+    "text": ""
+  }
+}

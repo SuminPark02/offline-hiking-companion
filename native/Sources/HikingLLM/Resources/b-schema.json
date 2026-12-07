@@ -1,0 +1,104 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "bundle_ids": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "care_bundle_ids": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "decision": {
+      "enum": [
+        "USE_RETRIEVAL",
+        "CLARIFY_CONFLICT"
+      ]
+    },
+    "fact_ids": {
+      "items": {
+        "enum": [
+          "OBS_session.battery"
+        ],
+        "type": "string"
+      },
+      "maxItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "movement_policy": {
+      "enum": [
+        "DO_NOT_ENTER",
+        "HOLD_VERIFY_LOCATION",
+        "PROTECT_NO_FORCED_WALK",
+        "STOP_AND_GET_HELP",
+        "AVOID_IMMEDIATE_HAZARD",
+        "ASSESS_BEFORE_CONTINUING"
+      ]
+    },
+    "primary_action_id": {
+      "enum": [
+        "NONE",
+        "ACTION_CHECK_MAP",
+        "ACTION_MAINTAIN",
+        "ACTION_REST"
+      ]
+    },
+    "priority": {
+      "enum": [
+        "EMERGENCY",
+        "STOP_ASSESS",
+        "ROUTE_CHECK",
+        "ROUTINE",
+        "CLARIFY"
+      ]
+    },
+    "reference_fact_ids": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "reply_template_id": {
+      "enum": [
+        "REPLY_FACTS"
+      ]
+    },
+    "secondary_action_ids": {
+      "items": {
+        "enum": [
+          "ACTION_CHECK_MAP",
+          "ACTION_MAINTAIN",
+          "ACTION_REST"
+        ],
+        "type": "string"
+      },
+      "maxItems": 3,
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "decision",
+    "bundle_ids",
+    "fact_ids",
+    "reply_template_id",
+    "priority",
+    "primary_action_id",
+    "secondary_action_ids",
+    "movement_policy",
+    "care_bundle_ids",
+    "reference_fact_ids"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,19 @@
+{
+  "source": "ganwol_app_bundle_20261123",
+  "production_ready": false,
+  "clinical_signoff": false,
+  "files": {
+    "runtime.sqlite": {
+      "sha256": "a81b199e3e037b5c3ba1e8c52bd9e53fdf6e224291e462449f5adbcdfd19290e",
+      "bytes": 13365248
+    },
+    "knowledge.sqlite": {
+      "sha256": "148e90e407bd2900978c524d80d405477b6b22d34a16ceec83f81c490348063e",
+      "bytes": 159744
+    },
+    "location_pack.json": {
+      "sha256": "ffd3c877214438f5e155b7e2a0ece705f2f4e0ea45944cf665f9a4035e97ac6a",
+      "bytes": 563883
+    }
+  }
+}

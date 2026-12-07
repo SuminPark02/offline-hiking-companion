@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "ganwol_virtual_hikes_v1",
+  "simulation": true,
+  "sourceFile": "native/Sources/HikingCore/Resources/ganwolsan.json",
+  "sourceSHA256": "797ff4b460e4f8b2df4c103cd9057ee007111f8bd13483daa50f2e60893c6141",
+  "sourceDate": "2016-12-31",
+  "selectedSegmentID": "ganwol-866-part-1",
+  "calculatedLengthMeters": 591.2901206485257,
+  "sourceElevationAvailable": false,
+  "syntheticFields": [
+    "GPS observation time",
+    "GPS accuracy",
+    "off-route position",
+    "elevation",
+    "heart rate",
+    "steps",
+    "battery",
+    "help button event",
+    "walking speed"
+  ],
+  "sourceFields": [
+    "single contiguous trail polyline latitude/longitude",
+    "original source-group metadata"
+  ],
+  "scenarioCount": 8,
+  "framesPerScenario": 157,
+  "distinctQuestions": 10,
+  "llmEvaluationExecuted": false,
+  "scenarioFiles": [
+    "scenarios/01_on_route.json",
+    "scenarios/02_off_route_return.json",
+    "scenarios/03_poor_accuracy.json",
+    "scenarios/04_stale_gps.json",
+    "scenarios/05_missing_gps.json",
+    "scenarios/06_rest.json",
+    "scenarios/07_missing_watch.json",
+    "scenarios/08_help_request.json"
+  ]
+}

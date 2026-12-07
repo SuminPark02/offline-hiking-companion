@@ -1,0 +1,3624 @@
+{
+  "schemaVersion": 1,
+  "id": "07_missing_watch",
+  "title": "위치는 정상이나 Watch 심박수가 없는 상태",
+  "simulation": true,
+  "sourceClassification": "SOURCE_TRAIL_WITH_AUTHORED_SENSOR_FIXTURE",
+  "realPhoneMeasurements": false,
+  "clockPolicy": "eventTime is replay time; rebase sensor and HR timestamps together for live-app playback",
+  "trailID": "ganwol-866-part-1",
+  "samplingIntervalSeconds": 5,
+  "frames": [
+    {
+      "offsetSeconds": 0,
+      "eventTime": 1795478400.0,
+      "sensor": {
+        "timestamp": 1795478400.0,
+        "coordinate": {
+          "latitude": 35.5605214431,
+          "longitude": 129.0434925839,
+          "elevation": 650.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 0,
+        "relativeAltitude": 0.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 5,
+      "eventTime": 1795478405.0,
+      "sensor": {
+        "timestamp": 1795478405.0,
+        "coordinate": {
+          "latitude": 35.560512591853794,
+          "longitude": 129.04353544417634,
+          "elevation": 650.54
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 6,
+        "relativeAltitude": 0.54
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 10,
+      "eventTime": 1795478410.0,
+      "sensor": {
+        "timestamp": 1795478410.0,
+        "coordinate": {
+          "latitude": 35.56050374060758,
+          "longitude": 129.04357830445267,
+          "elevation": 651.08
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 12,
+        "relativeAltitude": 1.08
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 15,
+      "eventTime": 1795478415.0,
+      "sensor": {
+        "timestamp": 1795478415.0,
+        "coordinate": {
+          "latitude": 35.56049488936137,
+          "longitude": 129.04362116472902,
+          "elevation": 651.63
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 18,
+        "relativeAltitude": 1.63
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 20,
+      "eventTime": 1795478420.0,
+      "sensor": {
+        "timestamp": 1795478420.0,
+        "coordinate": {
+          "latitude": 35.560486038115165,
+          "longitude": 129.04366402500537,
+          "elevation": 652.17
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 24,
+        "relativeAltitude": 2.17
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 25,
+      "eventTime": 1795478425.0,
+      "sensor": {
+        "timestamp": 1795478425.0,
+        "coordinate": {
+          "latitude": 35.56047718686895,
+          "longitude": 129.04370688528172,
+          "elevation": 652.71
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 30,
+        "relativeAltitude": 2.71
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 30,
+      "eventTime": 1795478430.0,
+      "sensor": {
+        "timestamp": 1795478430.0,
+        "coordinate": {
+          "latitude": 35.560468335622744,
+          "longitude": 129.04374974555805,
+          "elevation": 653.25
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 36,
+        "relativeAltitude": 3.25
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 35,
+      "eventTime": 1795478435.0,
+      "sensor": {
+        "timestamp": 1795478435.0,
+        "coordinate": {
+          "latitude": 35.56045948437654,
+          "longitude": 129.0437926058344,
+          "elevation": 653.79
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 43,
+        "relativeAltitude": 3.79
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 40,
+      "eventTime": 1795478440.0,
+      "sensor": {
+        "timestamp": 1795478440.0,
+        "coordinate": {
+          "latitude": 35.56045063313033,
+          "longitude": 129.04383546611075,
+          "elevation": 654.33
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 49,
+        "relativeAltitude": 4.33
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 45,
+      "eventTime": 1795478445.0,
+      "sensor": {
+        "timestamp": 1795478445.0,
+        "coordinate": {
+          "latitude": 35.560441781884116,
+          "longitude": 129.0438783263871,
+          "elevation": 654.87
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 55,
+        "relativeAltitude": 4.87
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 50,
+      "eventTime": 1795478450.0,
+      "sensor": {
+        "timestamp": 1795478450.0,
+        "coordinate": {
+          "latitude": 35.56045907993098,
+          "longitude": 129.04391108634996,
+          "elevation": 655.41
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 61,
+        "relativeAltitude": 5.41
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 55,
+      "eventTime": 1795478455.0,
+      "sensor": {
+        "timestamp": 1795478455.0,
+        "coordinate": {
+          "latitude": 35.56048628314268,
+          "longitude": 129.04394002038646,
+          "elevation": 655.95
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 67,
+        "relativeAltitude": 5.95
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 60,
+      "eventTime": 1795478460.0,
+      "sensor": {
+        "timestamp": 1795478460.0,
+        "coordinate": {
+          "latitude": 35.56051348635438,
+          "longitude": 129.04396895442295,
+          "elevation": 656.48
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 73,
+        "relativeAltitude": 6.48
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 65,
+      "eventTime": 1795478465.0,
+      "sensor": {
+        "timestamp": 1795478465.0,
+        "coordinate": {
+          "latitude": 35.56054068956608,
+          "longitude": 129.04399788845944,
+          "elevation": 657.02
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 80,
+        "relativeAltitude": 7.02
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 70,
+      "eventTime": 1795478470.0,
+      "sensor": {
+        "timestamp": 1795478470.0,
+        "coordinate": {
+          "latitude": 35.560567892777776,
+          "longitude": 129.04402682249594,
+          "elevation": 657.55
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 86,
+        "relativeAltitude": 7.55
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 75,
+      "eventTime": 1795478475.0,
+      "sensor": {
+        "timestamp": 1795478475.0,
+        "coordinate": {
+          "latitude": 35.56059713309779,
+          "longitude": 129.04405123258755,
+          "elevation": 658.09
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 92,
+        "relativeAltitude": 8.09
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 80,
+      "eventTime": 1795478480.0,
+      "sensor": {
+        "timestamp": 1795478480.0,
+        "coordinate": {
+          "latitude": 35.560631522548576,
+          "longitude": 129.0440642076545,
+          "elevation": 658.62
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 98,
+        "relativeAltitude": 8.62
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 85,
+      "eventTime": 1795478485.0,
+      "sensor": {
+        "timestamp": 1795478485.0,
+        "coordinate": {
+          "latitude": 35.56066591199937,
+          "longitude": 129.04407718272142,
+          "elevation": 659.15
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 104,
+        "relativeAltitude": 9.15
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 90,
+      "eventTime": 1795478490.0,
+      "sensor": {
+        "timestamp": 1795478490.0,
+        "coordinate": {
+          "latitude": 35.56070030145016,
+          "longitude": 129.04409015778833,
+          "elevation": 659.68
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 110,
+        "relativeAltitude": 9.68
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 95,
+      "eventTime": 1795478495.0,
+      "sensor": {
+        "timestamp": 1795478495.0,
+        "coordinate": {
+          "latitude": 35.56073469090096,
+          "longitude": 129.04410313285527,
+          "elevation": 660.21
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 116,
+        "relativeAltitude": 10.21
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 100,
+      "eventTime": 1795478500.0,
+      "sensor": {
+        "timestamp": 1795478500.0,
+        "coordinate": {
+          "latitude": 35.5607655968311,
+          "longitude": 129.04412135834414,
+          "elevation": 660.74
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 123,
+        "relativeAltitude": 10.74
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 105,
+      "eventTime": 1795478505.0,
+      "sensor": {
+        "timestamp": 1795478505.0,
+        "coordinate": {
+          "latitude": 35.560782851346275,
+          "longitude": 129.0441601594793,
+          "elevation": 661.27
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 129,
+        "relativeAltitude": 11.27
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 110,
+      "eventTime": 1795478510.0,
+      "sensor": {
+        "timestamp": 1795478510.0,
+        "coordinate": {
+          "latitude": 35.560800105861446,
+          "longitude": 129.04419896061447,
+          "elevation": 661.79
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 135,
+        "relativeAltitude": 11.79
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 115,
+      "eventTime": 1795478515.0,
+      "sensor": {
+        "timestamp": 1795478515.0,
+        "coordinate": {
+          "latitude": 35.560817360376625,
+          "longitude": 129.0442377617496,
+          "elevation": 662.31
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 141,
+        "relativeAltitude": 12.31
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 80,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 120,
+      "eventTime": 1795478520.0,
+      "sensor": {
+        "timestamp": 1795478520.0,
+        "coordinate": {
+          "latitude": 35.5608346148918,
+          "longitude": 129.04427656288476,
+          "elevation": 662.84
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 147,
+        "relativeAltitude": 12.84
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 125,
+      "eventTime": 1795478525.0,
+      "sensor": {
+        "timestamp": 1795478525.0,
+        "coordinate": {
+          "latitude": 35.560851869406974,
+          "longitude": 129.04431536401992,
+          "elevation": 663.36
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 153,
+        "relativeAltitude": 13.36
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 130,
+      "eventTime": 1795478530.0,
+      "sensor": {
+        "timestamp": 1795478530.0,
+        "coordinate": {
+          "latitude": 35.56085842126942,
+          "longitude": 129.0443573806253,
+          "elevation": 663.87
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 160,
+        "relativeAltitude": 13.87
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 135,
+      "eventTime": 1795478535.0,
+      "sensor": {
+        "timestamp": 1795478535.0,
+        "coordinate": {
+          "latitude": 35.56085767127197,
+          "longitude": 129.04440159097783,
+          "elevation": 664.39
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 166,
+        "relativeAltitude": 14.39
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 140,
+      "eventTime": 1795478540.0,
+      "sensor": {
+        "timestamp": 1795478540.0,
+        "coordinate": {
+          "latitude": 35.560856921274514,
+          "longitude": 129.0444458013303,
+          "elevation": 664.9
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 172,
+        "relativeAltitude": 14.9
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 145,
+      "eventTime": 1795478545.0,
+      "sensor": {
+        "timestamp": 1795478545.0,
+        "coordinate": {
+          "latitude": 35.56085617127707,
+          "longitude": 129.04449001168283,
+          "elevation": 665.41
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 178,
+        "relativeAltitude": 15.41
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 150,
+      "eventTime": 1795478550.0,
+      "sensor": {
+        "timestamp": 1795478550.0,
+        "coordinate": {
+          "latitude": 35.56085542127961,
+          "longitude": 129.0445342220353,
+          "elevation": 665.92
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 184,
+        "relativeAltitude": 15.92
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 155,
+      "eventTime": 1795478555.0,
+      "sensor": {
+        "timestamp": 1795478555.0,
+        "coordinate": {
+          "latitude": 35.56085467127967,
+          "longitude": 129.04457843238765,
+          "elevation": 666.43
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 190,
+        "relativeAltitude": 16.43
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 160,
+      "eventTime": 1795478560.0,
+      "sensor": {
+        "timestamp": 1795478560.0,
+        "coordinate": {
+          "latitude": 35.560853921210345,
+          "longitude": 129.04462264273602,
+          "elevation": 666.94
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 196,
+        "relativeAltitude": 16.94
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 165,
+      "eventTime": 1795478565.0,
+      "sensor": {
+        "timestamp": 1795478565.0,
+        "coordinate": {
+          "latitude": 35.56085317114102,
+          "longitude": 129.04466685308438,
+          "elevation": 667.44
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 203,
+        "relativeAltitude": 17.44
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 170,
+      "eventTime": 1795478570.0,
+      "sensor": {
+        "timestamp": 1795478570.0,
+        "coordinate": {
+          "latitude": 35.560852421071694,
+          "longitude": 129.04471106343274,
+          "elevation": 667.94
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 209,
+        "relativeAltitude": 17.94
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 175,
+      "eventTime": 1795478575.0,
+      "sensor": {
+        "timestamp": 1795478575.0,
+        "coordinate": {
+          "latitude": 35.56085167100237,
+          "longitude": 129.04475527378108,
+          "elevation": 668.44
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 215,
+        "relativeAltitude": 18.44
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 180,
+      "eventTime": 1795478580.0,
+      "sensor": {
+        "timestamp": 1795478580.0,
+        "coordinate": {
+          "latitude": 35.56085092093304,
+          "longitude": 129.04479948412944,
+          "elevation": 668.94
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 221,
+        "relativeAltitude": 18.94
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 185,
+      "eventTime": 1795478585.0,
+      "sensor": {
+        "timestamp": 1795478585.0,
+        "coordinate": {
+          "latitude": 35.560845673247066,
+          "longitude": 129.04484283319795,
+          "elevation": 669.43
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 227,
+        "relativeAltitude": 19.43
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 190,
+      "eventTime": 1795478590.0,
+      "sensor": {
+        "timestamp": 1795478590.0,
+        "coordinate": {
+          "latitude": 35.560835447951675,
+          "longitude": 129.04488522906942,
+          "elevation": 669.92
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 233,
+        "relativeAltitude": 19.92
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 195,
+      "eventTime": 1795478595.0,
+      "sensor": {
+        "timestamp": 1795478595.0,
+        "coordinate": {
+          "latitude": 35.560825222656284,
+          "longitude": 129.04492762494093,
+          "elevation": 670.41
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 240,
+        "relativeAltitude": 20.41
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 200,
+      "eventTime": 1795478600.0,
+      "sensor": {
+        "timestamp": 1795478600.0,
+        "coordinate": {
+          "latitude": 35.56081499736089,
+          "longitude": 129.04497002081243,
+          "elevation": 670.89
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 246,
+        "relativeAltitude": 20.89
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 205,
+      "eventTime": 1795478605.0,
+      "sensor": {
+        "timestamp": 1795478605.0,
+        "coordinate": {
+          "latitude": 35.5608047720655,
+          "longitude": 129.04501241668393,
+          "elevation": 671.38
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 252,
+        "relativeAltitude": 21.38
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 210,
+      "eventTime": 1795478610.0,
+      "sensor": {
+        "timestamp": 1795478610.0,
+        "coordinate": {
+          "latitude": 35.560794546770104,
+          "longitude": 129.04505481255543,
+          "elevation": 671.86
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 258,
+        "relativeAltitude": 21.86
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 215,
+      "eventTime": 1795478615.0,
+      "sensor": {
+        "timestamp": 1795478615.0,
+        "coordinate": {
+          "latitude": 35.56078432147471,
+          "longitude": 129.0450972084269,
+          "elevation": 672.33
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 264,
+        "relativeAltitude": 22.33
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 220,
+      "eventTime": 1795478620.0,
+      "sensor": {
+        "timestamp": 1795478620.0,
+        "coordinate": {
+          "latitude": 35.56077409617932,
+          "longitude": 129.0451396042984,
+          "elevation": 672.81
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 270,
+        "relativeAltitude": 22.81
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 225,
+      "eventTime": 1795478625.0,
+      "sensor": {
+        "timestamp": 1795478625.0,
+        "coordinate": {
+          "latitude": 35.56076661017723,
+          "longitude": 129.04518274251873,
+          "elevation": 673.28
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 276,
+        "relativeAltitude": 23.28
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 230,
+      "eventTime": 1795478630.0,
+      "sensor": {
+        "timestamp": 1795478630.0,
+        "coordinate": {
+          "latitude": 35.560761385328654,
+          "longitude": 129.0452264935119,
+          "elevation": 673.75
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 283,
+        "relativeAltitude": 23.75
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 235,
+      "eventTime": 1795478635.0,
+      "sensor": {
+        "timestamp": 1795478635.0,
+        "coordinate": {
+          "latitude": 35.56075616048008,
+          "longitude": 129.04527024450508,
+          "elevation": 674.21
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 289,
+        "relativeAltitude": 24.21
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 79,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 240,
+      "eventTime": 1795478640.0,
+      "sensor": {
+        "timestamp": 1795478640.0,
+        "coordinate": {
+          "latitude": 35.5607509356315,
+          "longitude": 129.04531399549828,
+          "elevation": 674.68
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 295,
+        "relativeAltitude": 24.68
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 245,
+      "eventTime": 1795478645.0,
+      "sensor": {
+        "timestamp": 1795478645.0,
+        "coordinate": {
+          "latitude": 35.560745710782925,
+          "longitude": 129.04535774649145,
+          "elevation": 675.14
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 301,
+        "relativeAltitude": 25.14
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 250,
+      "eventTime": 1795478650.0,
+      "sensor": {
+        "timestamp": 1795478650.0,
+        "coordinate": {
+          "latitude": 35.56074048593435,
+          "longitude": 129.04540149748465,
+          "elevation": 675.59
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 307,
+        "relativeAltitude": 25.59
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 255,
+      "eventTime": 1795478655.0,
+      "sensor": {
+        "timestamp": 1795478655.0,
+        "coordinate": {
+          "latitude": 35.56073948563654,
+          "longitude": 129.04544568210875,
+          "elevation": 676.05
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 313,
+        "relativeAltitude": 26.05
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 260,
+      "eventTime": 1795478660.0,
+      "sensor": {
+        "timestamp": 1795478660.0,
+        "coordinate": {
+          "latitude": 35.56073873526078,
+          "longitude": 129.04548989238623,
+          "elevation": 676.5
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 320,
+        "relativeAltitude": 26.5
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 265,
+      "eventTime": 1795478665.0,
+      "sensor": {
+        "timestamp": 1795478665.0,
+        "coordinate": {
+          "latitude": 35.56073798488502,
+          "longitude": 129.0455341026637,
+          "elevation": 676.94
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 326,
+        "relativeAltitude": 26.94
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 270,
+      "eventTime": 1795478670.0,
+      "sensor": {
+        "timestamp": 1795478670.0,
+        "coordinate": {
+          "latitude": 35.56073723450926,
+          "longitude": 129.0455783129412,
+          "elevation": 677.39
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 332,
+        "relativeAltitude": 27.39
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 275,
+      "eventTime": 1795478675.0,
+      "sensor": {
+        "timestamp": 1795478675.0,
+        "coordinate": {
+          "latitude": 35.56073648412722,
+          "longitude": 129.04562252321833,
+          "elevation": 677.83
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 338,
+        "relativeAltitude": 27.83
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 280,
+      "eventTime": 1795478680.0,
+      "sensor": {
+        "timestamp": 1795478680.0,
+        "coordinate": {
+          "latitude": 35.56073573367222,
+          "longitude": 129.04566673349146,
+          "elevation": 678.26
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 344,
+        "relativeAltitude": 28.26
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 285,
+      "eventTime": 1795478685.0,
+      "sensor": {
+        "timestamp": 1795478685.0,
+        "coordinate": {
+          "latitude": 35.56073498321721,
+          "longitude": 129.04571094376462,
+          "elevation": 678.7
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 350,
+        "relativeAltitude": 28.7
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 290,
+      "eventTime": 1795478690.0,
+      "sensor": {
+        "timestamp": 1795478690.0,
+        "coordinate": {
+          "latitude": 35.56073423276221,
+          "longitude": 129.04575515403775,
+          "elevation": 679.13
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 356,
+        "relativeAltitude": 29.13
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 295,
+      "eventTime": 1795478695.0,
+      "sensor": {
+        "timestamp": 1795478695.0,
+        "coordinate": {
+          "latitude": 35.56073348230721,
+          "longitude": 129.04579936431088,
+          "elevation": 679.55
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 363,
+        "relativeAltitude": 29.55
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 300,
+      "eventTime": 1795478700.0,
+      "sensor": {
+        "timestamp": 1795478700.0,
+        "coordinate": {
+          "latitude": 35.5607327318522,
+          "longitude": 129.04584357458404,
+          "elevation": 679.98
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 369,
+        "relativeAltitude": 29.98
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 305,
+      "eventTime": 1795478705.0,
+      "sensor": {
+        "timestamp": 1795478705.0,
+        "coordinate": {
+          "latitude": 35.5607319813972,
+          "longitude": 129.04588778485717,
+          "elevation": 680.4
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 375,
+        "relativeAltitude": 30.4
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 310,
+      "eventTime": 1795478710.0,
+      "sensor": {
+        "timestamp": 1795478710.0,
+        "coordinate": {
+          "latitude": 35.56072794613573,
+          "longitude": 129.04593168587598,
+          "elevation": 680.81
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 381,
+        "relativeAltitude": 30.81
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 315,
+      "eventTime": 1795478715.0,
+      "sensor": {
+        "timestamp": 1795478715.0,
+        "coordinate": {
+          "latitude": 35.56072321108793,
+          "longitude": 129.04597552101208,
+          "elevation": 681.23
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 387,
+        "relativeAltitude": 31.23
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 320,
+      "eventTime": 1795478720.0,
+      "sensor": {
+        "timestamp": 1795478720.0,
+        "coordinate": {
+          "latitude": 35.560718476040144,
+          "longitude": 129.04601935614818,
+          "elevation": 681.64
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 393,
+        "relativeAltitude": 31.64
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 325,
+      "eventTime": 1795478725.0,
+      "sensor": {
+        "timestamp": 1795478725.0,
+        "coordinate": {
+          "latitude": 35.560713740992355,
+          "longitude": 129.04606319128428,
+          "elevation": 682.04
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 400,
+        "relativeAltitude": 32.04
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 330,
+      "eventTime": 1795478730.0,
+      "sensor": {
+        "timestamp": 1795478730.0,
+        "coordinate": {
+          "latitude": 35.56070900594456,
+          "longitude": 129.04610702642037,
+          "elevation": 682.44
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 406,
+        "relativeAltitude": 32.44
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 335,
+      "eventTime": 1795478735.0,
+      "sensor": {
+        "timestamp": 1795478735.0,
+        "coordinate": {
+          "latitude": 35.56070427089677,
+          "longitude": 129.04615086155647,
+          "elevation": 682.84
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 412,
+        "relativeAltitude": 32.84
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 340,
+      "eventTime": 1795478740.0,
+      "sensor": {
+        "timestamp": 1795478740.0,
+        "coordinate": {
+          "latitude": 35.560698943569506,
+          "longitude": 129.04619458836106,
+          "elevation": 683.24
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 418,
+        "relativeAltitude": 33.24
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 345,
+      "eventTime": 1795478745.0,
+      "sensor": {
+        "timestamp": 1795478745.0,
+        "coordinate": {
+          "latitude": 35.56069309220349,
+          "longitude": 129.04623821931574,
+          "elevation": 683.63
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 424,
+        "relativeAltitude": 33.63
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 350,
+      "eventTime": 1795478750.0,
+      "sensor": {
+        "timestamp": 1795478750.0,
+        "coordinate": {
+          "latitude": 35.560687240837474,
+          "longitude": 129.04628185027042,
+          "elevation": 684.02
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 430,
+        "relativeAltitude": 34.02
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 355,
+      "eventTime": 1795478755.0,
+      "sensor": {
+        "timestamp": 1795478755.0,
+        "coordinate": {
+          "latitude": 35.56068138947146,
+          "longitude": 129.0463254812251,
+          "elevation": 684.4
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 436,
+        "relativeAltitude": 34.4
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 78,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 360,
+      "eventTime": 1795478760.0,
+      "sensor": {
+        "timestamp": 1795478760.0,
+        "coordinate": {
+          "latitude": 35.56067553810544,
+          "longitude": 129.04636911217978,
+          "elevation": 684.78
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 443,
+        "relativeAltitude": 34.78
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 365,
+      "eventTime": 1795478765.0,
+      "sensor": {
+        "timestamp": 1795478765.0,
+        "coordinate": {
+          "latitude": 35.56066968668863,
+          "longitude": 129.04641274311453,
+          "elevation": 685.16
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 449,
+        "relativeAltitude": 35.16
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 370,
+      "eventTime": 1795478770.0,
+      "sensor": {
+        "timestamp": 1795478770.0,
+        "coordinate": {
+          "latitude": 35.560663835240106,
+          "longitude": 129.04645637403684,
+          "elevation": 685.53
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 455,
+        "relativeAltitude": 35.53
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 375,
+      "eventTime": 1795478775.0,
+      "sensor": {
+        "timestamp": 1795478775.0,
+        "coordinate": {
+          "latitude": 35.56065798379159,
+          "longitude": 129.04650000495914,
+          "elevation": 685.9
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 461,
+        "relativeAltitude": 35.9
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 380,
+      "eventTime": 1795478780.0,
+      "sensor": {
+        "timestamp": 1795478780.0,
+        "coordinate": {
+          "latitude": 35.56065213234307,
+          "longitude": 129.04654363588145,
+          "elevation": 686.27
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 467,
+        "relativeAltitude": 36.27
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 385,
+      "eventTime": 1795478785.0,
+      "sensor": {
+        "timestamp": 1795478785.0,
+        "coordinate": {
+          "latitude": 35.56064628089455,
+          "longitude": 129.04658726680375,
+          "elevation": 686.63
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 473,
+        "relativeAltitude": 36.63
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 390,
+      "eventTime": 1795478790.0,
+      "sensor": {
+        "timestamp": 1795478790.0,
+        "coordinate": {
+          "latitude": 35.56062530696804,
+          "longitude": 129.04662037080104,
+          "elevation": 686.99
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 480,
+        "relativeAltitude": 36.99
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 395,
+      "eventTime": 1795478795.0,
+      "sensor": {
+        "timestamp": 1795478795.0,
+        "coordinate": {
+          "latitude": 35.56059787852928,
+          "longitude": 129.04664898174062,
+          "elevation": 687.35
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 486,
+        "relativeAltitude": 37.35
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 400,
+      "eventTime": 1795478800.0,
+      "sensor": {
+        "timestamp": 1795478800.0,
+        "coordinate": {
+          "latitude": 35.56057045009052,
+          "longitude": 129.0466775926802,
+          "elevation": 687.7
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 492,
+        "relativeAltitude": 37.7
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 405,
+      "eventTime": 1795478805.0,
+      "sensor": {
+        "timestamp": 1795478805.0,
+        "coordinate": {
+          "latitude": 35.56054302165176,
+          "longitude": 129.04670620361978,
+          "elevation": 688.05
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 498,
+        "relativeAltitude": 38.05
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 410,
+      "eventTime": 1795478810.0,
+      "sensor": {
+        "timestamp": 1795478810.0,
+        "coordinate": {
+          "latitude": 35.560515593213005,
+          "longitude": 129.04673481455936,
+          "elevation": 688.39
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 504,
+        "relativeAltitude": 38.39
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 415,
+      "eventTime": 1795478815.0,
+      "sensor": {
+        "timestamp": 1795478815.0,
+        "coordinate": {
+          "latitude": 35.56048816477424,
+          "longitude": 129.04676342549894,
+          "elevation": 688.73
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 510,
+        "relativeAltitude": 38.73
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 420,
+      "eventTime": 1795478820.0,
+      "sensor": {
+        "timestamp": 1795478820.0,
+        "coordinate": {
+          "latitude": 35.560460736335486,
+          "longitude": 129.04679203643852,
+          "elevation": 689.07
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 516,
+        "relativeAltitude": 39.07
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 425,
+      "eventTime": 1795478825.0,
+      "sensor": {
+        "timestamp": 1795478825.0,
+        "coordinate": {
+          "latitude": 35.56043330789672,
+          "longitude": 129.0468206473781,
+          "elevation": 689.4
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 523,
+        "relativeAltitude": 39.4
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 430,
+      "eventTime": 1795478830.0,
+      "sensor": {
+        "timestamp": 1795478830.0,
+        "coordinate": {
+          "latitude": 35.56040350351585,
+          "longitude": 129.04684341416262,
+          "elevation": 689.74
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 529,
+        "relativeAltitude": 39.74
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 435,
+      "eventTime": 1795478835.0,
+      "sensor": {
+        "timestamp": 1795478835.0,
+        "coordinate": {
+          "latitude": 35.56036842327991,
+          "longitude": 129.0468532038149,
+          "elevation": 690.06
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 535,
+        "relativeAltitude": 40.06
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 440,
+      "eventTime": 1795478840.0,
+      "sensor": {
+        "timestamp": 1795478840.0,
+        "coordinate": {
+          "latitude": 35.560333343043965,
+          "longitude": 129.04686299346713,
+          "elevation": 690.39
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 541,
+        "relativeAltitude": 40.39
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 445,
+      "eventTime": 1795478845.0,
+      "sensor": {
+        "timestamp": 1795478845.0,
+        "coordinate": {
+          "latitude": 35.560298262808026,
+          "longitude": 129.0468727831194,
+          "elevation": 690.71
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 547,
+        "relativeAltitude": 40.71
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 450,
+      "eventTime": 1795478850.0,
+      "sensor": {
+        "timestamp": 1795478850.0,
+        "coordinate": {
+          "latitude": 35.56026318257208,
+          "longitude": 129.04688257277166,
+          "elevation": 691.02
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 553,
+        "relativeAltitude": 41.02
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 455,
+      "eventTime": 1795478855.0,
+      "sensor": {
+        "timestamp": 1795478855.0,
+        "coordinate": {
+          "latitude": 35.56022810233614,
+          "longitude": 129.0468923624239,
+          "elevation": 691.34
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 560,
+        "relativeAltitude": 41.34
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 460,
+      "eventTime": 1795478860.0,
+      "sensor": {
+        "timestamp": 1795478860.0,
+        "coordinate": {
+          "latitude": 35.56019260637689,
+          "longitude": 129.04689891041588,
+          "elevation": 691.65
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 566,
+        "relativeAltitude": 41.65
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 465,
+      "eventTime": 1795478865.0,
+      "sensor": {
+        "timestamp": 1795478865.0,
+        "coordinate": {
+          "latitude": 35.5601567774233,
+          "longitude": 129.04690286183822,
+          "elevation": 691.95
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 572,
+        "relativeAltitude": 41.95
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 470,
+      "eventTime": 1795478870.0,
+      "sensor": {
+        "timestamp": 1795478870.0,
+        "coordinate": {
+          "latitude": 35.56012094846972,
+          "longitude": 129.0469068132606,
+          "elevation": 692.26
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 578,
+        "relativeAltitude": 42.26
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 475,
+      "eventTime": 1795478875.0,
+      "sensor": {
+        "timestamp": 1795478875.0,
+        "coordinate": {
+          "latitude": 35.56008511951613,
+          "longitude": 129.04691076468296,
+          "elevation": 692.56
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 584,
+        "relativeAltitude": 42.56
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 77,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 480,
+      "eventTime": 1795478880.0,
+      "sensor": {
+        "timestamp": 1795478880.0,
+        "coordinate": {
+          "latitude": 35.560049290562546,
+          "longitude": 129.0469147161053,
+          "elevation": 692.85
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 590,
+        "relativeAltitude": 42.85
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 485,
+      "eventTime": 1795478885.0,
+      "sensor": {
+        "timestamp": 1795478885.0,
+        "coordinate": {
+          "latitude": 35.56001346160896,
+          "longitude": 129.04691866752768,
+          "elevation": 693.15
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 596,
+        "relativeAltitude": 43.15
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 490,
+      "eventTime": 1795478890.0,
+      "sensor": {
+        "timestamp": 1795478890.0,
+        "coordinate": {
+          "latitude": 35.5599776007744,
+          "longitude": 129.04692147998009,
+          "elevation": 693.44
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 603,
+        "relativeAltitude": 43.44
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 495,
+      "eventTime": 1795478895.0,
+      "sensor": {
+        "timestamp": 1795478895.0,
+        "coordinate": {
+          "latitude": 35.55994163560933,
+          "longitude": 129.0469205651526,
+          "elevation": 693.72
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 609,
+        "relativeAltitude": 43.72
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 500,
+      "eventTime": 1795478900.0,
+      "sensor": {
+        "timestamp": 1795478900.0,
+        "coordinate": {
+          "latitude": 35.55990567044426,
+          "longitude": 129.04691965032512,
+          "elevation": 694.01
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 615,
+        "relativeAltitude": 44.01
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 505,
+      "eventTime": 1795478905.0,
+      "sensor": {
+        "timestamp": 1795478905.0,
+        "coordinate": {
+          "latitude": 35.55986970527919,
+          "longitude": 129.04691873549763,
+          "elevation": 694.29
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 621,
+        "relativeAltitude": 44.29
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 510,
+      "eventTime": 1795478910.0,
+      "sensor": {
+        "timestamp": 1795478910.0,
+        "coordinate": {
+          "latitude": 35.559833740114115,
+          "longitude": 129.04691782067013,
+          "elevation": 694.57
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 627,
+        "relativeAltitude": 44.57
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 515,
+      "eventTime": 1795478915.0,
+      "sensor": {
+        "timestamp": 1795478915.0,
+        "coordinate": {
+          "latitude": 35.55979777494905,
+          "longitude": 129.04691690584264,
+          "elevation": 694.84
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 633,
+        "relativeAltitude": 44.84
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 520,
+      "eventTime": 1795478920.0,
+      "sensor": {
+        "timestamp": 1795478920.0,
+        "coordinate": {
+          "latitude": 35.55976180978401,
+          "longitude": 129.04691599101486,
+          "elevation": 695.11
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 640,
+        "relativeAltitude": 45.11
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 525,
+      "eventTime": 1795478925.0,
+      "sensor": {
+        "timestamp": 1795478925.0,
+        "coordinate": {
+          "latitude": 35.55972584461898,
+          "longitude": 129.04691507618693,
+          "elevation": 695.38
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 646,
+        "relativeAltitude": 45.38
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 530,
+      "eventTime": 1795478930.0,
+      "sensor": {
+        "timestamp": 1795478930.0,
+        "coordinate": {
+          "latitude": 35.559689879453956,
+          "longitude": 129.04691416135898,
+          "elevation": 695.65
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 652,
+        "relativeAltitude": 45.65
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 535,
+      "eventTime": 1795478935.0,
+      "sensor": {
+        "timestamp": 1795478935.0,
+        "coordinate": {
+          "latitude": 35.55965391428893,
+          "longitude": 129.04691324653103,
+          "elevation": 695.91
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 658,
+        "relativeAltitude": 45.91
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 540,
+      "eventTime": 1795478940.0,
+      "sensor": {
+        "timestamp": 1795478940.0,
+        "coordinate": {
+          "latitude": 35.559617949123904,
+          "longitude": 129.0469123317031,
+          "elevation": 696.17
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 664,
+        "relativeAltitude": 46.17
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 545,
+      "eventTime": 1795478945.0,
+      "sensor": {
+        "timestamp": 1795478945.0,
+        "coordinate": {
+          "latitude": 35.55958200350172,
+          "longitude": 129.04691185085434,
+          "elevation": 696.43
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 670,
+        "relativeAltitude": 46.43
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 550,
+      "eventTime": 1795478950.0,
+      "sensor": {
+        "timestamp": 1795478950.0,
+        "coordinate": {
+          "latitude": 35.559546340208854,
+          "longitude": 129.04691763956876,
+          "elevation": 696.69
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 676,
+        "relativeAltitude": 46.69
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 555,
+      "eventTime": 1795478955.0,
+      "sensor": {
+        "timestamp": 1795478955.0,
+        "coordinate": {
+          "latitude": 35.55951067691599,
+          "longitude": 129.04692342828318,
+          "elevation": 696.94
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 683,
+        "relativeAltitude": 46.94
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 560,
+      "eventTime": 1795478960.0,
+      "sensor": {
+        "timestamp": 1795478960.0,
+        "coordinate": {
+          "latitude": 35.55947501362313,
+          "longitude": 129.0469292169976,
+          "elevation": 697.19
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 689,
+        "relativeAltitude": 47.19
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 565,
+      "eventTime": 1795478965.0,
+      "sensor": {
+        "timestamp": 1795478965.0,
+        "coordinate": {
+          "latitude": 35.559439350330265,
+          "longitude": 129.04693500571202,
+          "elevation": 697.44
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 695,
+        "relativeAltitude": 47.44
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 570,
+      "eventTime": 1795478970.0,
+      "sensor": {
+        "timestamp": 1795478970.0,
+        "coordinate": {
+          "latitude": 35.5594036870374,
+          "longitude": 129.04694079442643,
+          "elevation": 697.68
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 701,
+        "relativeAltitude": 47.68
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 575,
+      "eventTime": 1795478975.0,
+      "sensor": {
+        "timestamp": 1795478975.0,
+        "coordinate": {
+          "latitude": 35.55936802374454,
+          "longitude": 129.04694658314085,
+          "elevation": 697.93
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 707,
+        "relativeAltitude": 47.93
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 580,
+      "eventTime": 1795478980.0,
+      "sensor": {
+        "timestamp": 1795478980.0,
+        "coordinate": {
+          "latitude": 35.55933236045168,
+          "longitude": 129.04695237185527,
+          "elevation": 698.17
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 713,
+        "relativeAltitude": 48.17
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 585,
+      "eventTime": 1795478985.0,
+      "sensor": {
+        "timestamp": 1795478985.0,
+        "coordinate": {
+          "latitude": 35.559296697158814,
+          "longitude": 129.0469581605697,
+          "elevation": 698.41
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 720,
+        "relativeAltitude": 48.41
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 590,
+      "eventTime": 1795478990.0,
+      "sensor": {
+        "timestamp": 1795478990.0,
+        "coordinate": {
+          "latitude": 35.55926103386595,
+          "longitude": 129.0469639492841,
+          "elevation": 698.64
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 726,
+        "relativeAltitude": 48.64
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 595,
+      "eventTime": 1795478995.0,
+      "sensor": {
+        "timestamp": 1795478995.0,
+        "coordinate": {
+          "latitude": 35.5592251055585,
+          "longitude": 129.0469655278076,
+          "elevation": 698.88
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 732,
+        "relativeAltitude": 48.88
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 76,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 600,
+      "eventTime": 1795479000.0,
+      "sensor": {
+        "timestamp": 1795479000.0,
+        "coordinate": {
+          "latitude": 35.5591891423391,
+          "longitude": 129.04696655169766,
+          "elevation": 699.11
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 738,
+        "relativeAltitude": 49.11
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 605,
+      "eventTime": 1795479005.0,
+      "sensor": {
+        "timestamp": 1795479005.0,
+        "coordinate": {
+          "latitude": 35.559153179119704,
+          "longitude": 129.04696757558776,
+          "elevation": 699.34
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 744,
+        "relativeAltitude": 49.34
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 610,
+      "eventTime": 1795479010.0,
+      "sensor": {
+        "timestamp": 1795479010.0,
+        "coordinate": {
+          "latitude": 35.55911721590031,
+          "longitude": 129.04696859947785,
+          "elevation": 699.57
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 750,
+        "relativeAltitude": 49.57
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 615,
+      "eventTime": 1795479015.0,
+      "sensor": {
+        "timestamp": 1795479015.0,
+        "coordinate": {
+          "latitude": 35.55908125268091,
+          "longitude": 129.04696962336794,
+          "elevation": 699.79
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 756,
+        "relativeAltitude": 49.79
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 620,
+      "eventTime": 1795479020.0,
+      "sensor": {
+        "timestamp": 1795479020.0,
+        "coordinate": {
+          "latitude": 35.559045289461515,
+          "longitude": 129.046970647258,
+          "elevation": 700.02
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 763,
+        "relativeAltitude": 50.02
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 625,
+      "eventTime": 1795479025.0,
+      "sensor": {
+        "timestamp": 1795479025.0,
+        "coordinate": {
+          "latitude": 35.55900932624211,
+          "longitude": 129.0469716711481,
+          "elevation": 700.24
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 769,
+        "relativeAltitude": 50.24
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 630,
+      "eventTime": 1795479030.0,
+      "sensor": {
+        "timestamp": 1795479030.0,
+        "coordinate": {
+          "latitude": 35.558973363022716,
+          "longitude": 129.0469726950382,
+          "elevation": 700.46
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 775,
+        "relativeAltitude": 50.46
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 635,
+      "eventTime": 1795479035.0,
+      "sensor": {
+        "timestamp": 1795479035.0,
+        "coordinate": {
+          "latitude": 35.55893739980332,
+          "longitude": 129.04697371892829,
+          "elevation": 700.68
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 781,
+        "relativeAltitude": 50.68
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 640,
+      "eventTime": 1795479040.0,
+      "sensor": {
+        "timestamp": 1795479040.0,
+        "coordinate": {
+          "latitude": 35.55890143658392,
+          "longitude": 129.04697474281835,
+          "elevation": 700.9
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 787,
+        "relativeAltitude": 50.9
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 645,
+      "eventTime": 1795479045.0,
+      "sensor": {
+        "timestamp": 1795479045.0,
+        "coordinate": {
+          "latitude": 35.55886547336453,
+          "longitude": 129.04697576670844,
+          "elevation": 701.11
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 793,
+        "relativeAltitude": 51.11
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 650,
+      "eventTime": 1795479050.0,
+      "sensor": {
+        "timestamp": 1795479050.0,
+        "coordinate": {
+          "latitude": 35.55882951014513,
+          "longitude": 129.04697679059853,
+          "elevation": 701.33
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 800,
+        "relativeAltitude": 51.33
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 655,
+      "eventTime": 1795479055.0,
+      "sensor": {
+        "timestamp": 1795479055.0,
+        "coordinate": {
+          "latitude": 35.55879354692573,
+          "longitude": 129.04697781448863,
+          "elevation": 701.54
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 806,
+        "relativeAltitude": 51.54
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 660,
+      "eventTime": 1795479060.0,
+      "sensor": {
+        "timestamp": 1795479060.0,
+        "coordinate": {
+          "latitude": 35.55875758370633,
+          "longitude": 129.0469788383787,
+          "elevation": 701.75
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 812,
+        "relativeAltitude": 51.75
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 665,
+      "eventTime": 1795479065.0,
+      "sensor": {
+        "timestamp": 1795479065.0,
+        "coordinate": {
+          "latitude": 35.558721620486935,
+          "longitude": 129.04697986226878,
+          "elevation": 701.96
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 818,
+        "relativeAltitude": 51.96
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 670,
+      "eventTime": 1795479070.0,
+      "sensor": {
+        "timestamp": 1795479070.0,
+        "coordinate": {
+          "latitude": 35.55868565726754,
+          "longitude": 129.04698088615888,
+          "elevation": 702.17
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 824,
+        "relativeAltitude": 52.17
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 675,
+      "eventTime": 1795479075.0,
+      "sensor": {
+        "timestamp": 1795479075.0,
+        "coordinate": {
+          "latitude": 35.55864969404814,
+          "longitude": 129.04698191004897,
+          "elevation": 702.38
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 830,
+        "relativeAltitude": 52.38
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 680,
+      "eventTime": 1795479080.0,
+      "sensor": {
+        "timestamp": 1795479080.0,
+        "coordinate": {
+          "latitude": 35.558613730828746,
+          "longitude": 129.04698293393906,
+          "elevation": 702.59
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 836,
+        "relativeAltitude": 52.59
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 685,
+      "eventTime": 1795479085.0,
+      "sensor": {
+        "timestamp": 1795479085.0,
+        "coordinate": {
+          "latitude": 35.55857776760934,
+          "longitude": 129.04698395782913,
+          "elevation": 702.8
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 843,
+        "relativeAltitude": 52.8
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 690,
+      "eventTime": 1795479090.0,
+      "sensor": {
+        "timestamp": 1795479090.0,
+        "coordinate": {
+          "latitude": 35.55854180438995,
+          "longitude": 129.04698498171922,
+          "elevation": 703.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 849,
+        "relativeAltitude": 53.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 695,
+      "eventTime": 1795479095.0,
+      "sensor": {
+        "timestamp": 1795479095.0,
+        "coordinate": {
+          "latitude": 35.55850584117055,
+          "longitude": 129.0469860056093,
+          "elevation": 703.21
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 855,
+        "relativeAltitude": 53.21
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 700,
+      "eventTime": 1795479100.0,
+      "sensor": {
+        "timestamp": 1795479100.0,
+        "coordinate": {
+          "latitude": 35.558469877951154,
+          "longitude": 129.0469870294994,
+          "elevation": 703.41
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 861,
+        "relativeAltitude": 53.41
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 705,
+      "eventTime": 1795479105.0,
+      "sensor": {
+        "timestamp": 1795479105.0,
+        "coordinate": {
+          "latitude": 35.55843391473176,
+          "longitude": 129.04698805338947,
+          "elevation": 703.62
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 867,
+        "relativeAltitude": 53.62
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 710,
+      "eventTime": 1795479110.0,
+      "sensor": {
+        "timestamp": 1795479110.0,
+        "coordinate": {
+          "latitude": 35.558405603784244,
+          "longitude": 129.04701108064233,
+          "elevation": 703.82
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 873,
+        "relativeAltitude": 53.82
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 715,
+      "eventTime": 1795479115.0,
+      "sensor": {
+        "timestamp": 1795479115.0,
+        "coordinate": {
+          "latitude": 35.55838015210241,
+          "longitude": 129.04704232943527,
+          "elevation": 704.02
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 880,
+        "relativeAltitude": 54.02
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 75,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 720,
+      "eventTime": 1795479120.0,
+      "sensor": {
+        "timestamp": 1795479120.0,
+        "coordinate": {
+          "latitude": 35.55835470042057,
+          "longitude": 129.04707357822818,
+          "elevation": 704.23
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 886,
+        "relativeAltitude": 54.23
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 725,
+      "eventTime": 1795479125.0,
+      "sensor": {
+        "timestamp": 1795479125.0,
+        "coordinate": {
+          "latitude": 35.55832192360652,
+          "longitude": 129.04709107023456,
+          "elevation": 704.43
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 892,
+        "relativeAltitude": 54.43
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 730,
+      "eventTime": 1795479130.0,
+      "sensor": {
+        "timestamp": 1795479130.0,
+        "coordinate": {
+          "latitude": 35.558288441340224,
+          "longitude": 129.04710723738347,
+          "elevation": 704.63
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 898,
+        "relativeAltitude": 54.63
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 735,
+      "eventTime": 1795479135.0,
+      "sensor": {
+        "timestamp": 1795479135.0,
+        "coordinate": {
+          "latitude": 35.55825495907393,
+          "longitude": 129.04712340453239,
+          "elevation": 704.83
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 904,
+        "relativeAltitude": 54.83
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 740,
+      "eventTime": 1795479140.0,
+      "sensor": {
+        "timestamp": 1795479140.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 745,
+      "eventTime": 1795479145.0,
+      "sensor": {
+        "timestamp": 1795479145.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 750,
+      "eventTime": 1795479150.0,
+      "sensor": {
+        "timestamp": 1795479150.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 755,
+      "eventTime": 1795479155.0,
+      "sensor": {
+        "timestamp": 1795479155.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 760,
+      "eventTime": 1795479160.0,
+      "sensor": {
+        "timestamp": 1795479160.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 765,
+      "eventTime": 1795479165.0,
+      "sensor": {
+        "timestamp": 1795479165.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 770,
+      "eventTime": 1795479170.0,
+      "sensor": {
+        "timestamp": 1795479170.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 775,
+      "eventTime": 1795479175.0,
+      "sensor": {
+        "timestamp": 1795479175.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    {
+      "offsetSeconds": 780,
+      "eventTime": 1795479180.0,
+      "sensor": {
+        "timestamp": 1795479180.0,
+        "coordinate": {
+          "latitude": 35.5582274189,
+          "longitude": 129.0471367025,
+          "elevation": 705.0
+        },
+        "horizontalAccuracy": 5.0,
+        "verticalAccuracy": 10.0,
+        "steps": 909,
+        "relativeAltitude": 55.0
+      },
+      "heartRate": null,
+      "heartRateTimestamp": null,
+      "batteryPercent": 74,
+      "helpRequested": false,
+      "labels": [
+        "SYNTHETIC_FIXTURE"
+      ]
+    }
+  ]
+}

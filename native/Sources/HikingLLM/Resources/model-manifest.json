@@ -1,0 +1,10 @@
+{
+  "id": "qwen25_1p5b-v7-Q4_K_M",
+  "label": "간월산 v7 · Qwen 1.5B",
+  "sha256": "aa91122594faa4dca17fce0d37a8fbc5036e5751731439b7428f9fcaf70fff0e",
+  "bytes": 986048160,
+  "training": "v7 epoch 1 selected LoRA merged; Q4_K_M",
+  "domainFineTuned": true,
+  "integration": "Native SQLite state/action/care/operational RAG with transactional in-memory conversation, conditional source cards, schema/exact-B verification",
+  "source": "ganwol_app_bundle_20261123"
+}

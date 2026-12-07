@@ -1,0 +1,164 @@
+{
+  "passed": true,
+  "scenarioCount": 8,
+  "frameCount": 1256,
+  "distinctQuestions": 10,
+  "navigationEngine": "actual Swift NavigationEngine from application sources",
+  "allCoordinatesWithinBundledMapBounds": true,
+  "llmEvaluationExecuted": false,
+  "checks": [
+    "source hash",
+    "unique questions",
+    "monotonic event time",
+    "five-second sampling",
+    "off-route persistence and recovery",
+    "GPS stale and unavailable",
+    "no distance for uncertain GPS",
+    "stationary rest",
+    "missing HR",
+    "section-end arrival",
+    "GPX XML"
+  ],
+  "scenarios": [
+    {
+      "id": "01_on_route",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 725,
+          "status": "arrived"
+        }
+      ]
+    },
+    {
+      "id": "02_off_route_return",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 255,
+          "status": "offRoute"
+        },
+        {
+          "offsetSeconds": 335,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 725,
+          "status": "arrived"
+        }
+      ]
+    },
+    {
+      "id": "03_poor_accuracy",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 240,
+          "status": "uncertain"
+        },
+        {
+          "offsetSeconds": 335,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 725,
+          "status": "arrived"
+        }
+      ]
+    },
+    {
+      "id": "04_stale_gps",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 240,
+          "status": "uncertain"
+        },
+        {
+          "offsetSeconds": 335,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 725,
+          "status": "arrived"
+        }
+      ]
+    },
+    {
+      "id": "05_missing_gps",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 255,
+          "status": "uncertain"
+        },
+        {
+          "offsetSeconds": 335,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 725,
+          "status": "arrived"
+        }
+      ]
+    },
+    {
+      "id": "06_rest",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        }
+      ]
+    },
+    {
+      "id": "07_missing_watch",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 725,
+          "status": "arrived"
+        }
+      ]
+    },
+    {
+      "id": "08_help_request",
+      "frames": 157,
+      "navigationTransitions": [
+        {
+          "offsetSeconds": 0,
+          "status": "onRoute"
+        },
+        {
+          "offsetSeconds": 725,
+          "status": "arrived"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "866",
+  "name": "등억알프스리구간",
+  "distanceMeters": 2210.0,
+  "difficulty": "중간",
+  "uphillMinutes": 83.0,
+  "downhillMinutes": 58.0,
+  "sourceDate": "2016-12-31",
+  "rawAttributes": {
+    "FID": 2,
+    "PMNTN_SN": 866,
+    "MNTN_CODE": "317104301",
+    "MNTN_NM": "간월산",
+    "PMNTN_NM": "등억알프스리구간",
+    "PMNTN_MAIN": " ",
+    "PMNTN_LT": 2.21,
+    "PMNTN_DFFL": "중간",
+    "PMNTN_UPPL": 83,
+    "PMNTN_GODN": 58,
+    "PMNTN_MTRQ": " ",
+    "PMNTN_CNRL": " ",
+    "PMNTN_CLS_": " ",
+    "PMNTN_RISK": " ",
+    "PMNTN_RECO": " ",
+    "DATA_STDR_": "2016-12-31",
+    "MNTN_ID": "317100201"
+  }
+}

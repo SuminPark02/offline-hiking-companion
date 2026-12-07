@@ -1,0 +1,38 @@
+{
+  "version": "b11785",
+  "upstreamArchiveSHA256": "9b1d4cf628f14f939647b01b693764e29ef8766d01e999a30ede412e111742ad",
+  "sourceArchiveSHA256": "b1a3b8c883f319b75e32e24dc15b9c5e337c7d55b325188524e9f625e7d331ca",
+  "simulator": "Built from matching upstream source using build-xcframework.sh ios-sim",
+  "platforms": [
+    {
+      "BinaryPath": "llama.framework/llama",
+      "LibraryIdentifier": "ios-arm64",
+      "LibraryPath": "llama.framework",
+      "SupportedArchitectures": [
+        "arm64"
+      ],
+      "SupportedPlatform": "ios"
+    },
+    {
+      "BinaryPath": "llama.framework/Versions/A/llama",
+      "LibraryIdentifier": "macos-arm64_x86_64",
+      "LibraryPath": "llama.framework",
+      "SupportedArchitectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "SupportedPlatform": "macos"
+    },
+    {
+      "BinaryPath": "llama.framework/llama",
+      "LibraryIdentifier": "ios-arm64_x86_64-simulator",
+      "LibraryPath": "llama.framework",
+      "SupportedArchitectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "SupportedPlatform": "ios",
+      "SupportedPlatformVariant": "simulator"
+    }
+  ]
+}
