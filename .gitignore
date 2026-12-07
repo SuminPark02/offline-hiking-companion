@@ -41,6 +41,7 @@ node_modules/
 /docs/data/
 *.mov
 *.mp4
+!/docs/media/hiking-demo.mp4
 /HR.csv
 /synth10_HR_tims.csv
 /HikeModel.swift

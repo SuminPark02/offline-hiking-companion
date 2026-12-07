@@ -1,8 +1,12 @@
 # Offline Hiking Companion
 
+## Demo video
+
+[산행 앱 데모 영상 보기](docs/media/hiking-demo.mp4)
+
 ## GitHub 소스 구성
 
-이 저장소에는 iPhone·Apple Watch 앱 소스, 테스트, 내장 지도·RAG 리소스, llama.cpp 런타임과 라이선스, 백엔드 및 웹 데모를 포함합니다. 모델 가중치, 원본 학습 번들, 기기 실험 원시 로그, 녹화, 배포 ZIP 및 로컬 백업은 포함하지 않습니다.
+이 저장소에는 iPhone·Apple Watch 앱 소스, 테스트, 내장 지도·RAG 리소스, llama.cpp 런타임과 라이선스, 백엔드, 웹 데모 및 위 데모 영상을 포함합니다. 모델 가중치, 원본 학습 번들, 기기 실험 원시 로그, 기타 원본 녹화, 배포 ZIP 및 로컬 백업은 포함하지 않습니다.
 
 기기 내 LLM을 사용하려면 별도로 전달받은 `qwen25_1p5b-v7-Q4_K_M.gguf`를 `native/Sources/HikingLLM/Models/`에 넣으세요. 다른 모델로 교체할 때는 [모델 설정 문서](docs/TRAINED_MODEL.md)와 `native/Sources/HikingLLM/Resources/model-manifest.json`을 함께 확인하세요. `tools/`의 학습 번들·실험 관련 도구는 제외된 원본 자료를 별도로 준비해야 합니다. iPhone 설치 시 Xcode에서 본인의 개발 팀과 서명 설정을 지정해야 합니다.
 
